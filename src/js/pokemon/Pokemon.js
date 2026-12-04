@@ -2588,7 +2588,29 @@ function Pokemon(id, i, b, d){
 
 					cpmIndex = cpms.indexOf(self.getCPMByLevel(newLevel));
 					break;
+
+				case "minior_meteor":
+					if(battleCP == 1500){
+						newLevel = Math.floor((47 * self.level / 25 + 1) * 2) / 2;
+					} else if(battleCP == 2500){
+						newLevel = Math.floor((73 * self.level / 50 + 26 / 25) * 2) / 2;
+					}
+					break;
+
+				case "minior_core":
+					if(battleCP == 1500){
+						newLevel = Math.round((self.level - 1) * 25 / 47 * 2) / 2;
+					} else if(battleCP == 2500){
+						newLevel = Math.round((self.level - 26 / 25) * 50 / 73 * 2) / 2;
+					}
+					break;
 			}
+		}
+
+		// Minior's effective form level can change in half-level increments.
+		var isMiniorForm = formId == "minior_core" || formId == "minior_meteor";
+		if(isMiniorForm){
+			newLevel = Math.max(1, Math.min(newLevel, 55));
 		}
 
 		let newCPM = cpms[cpmIndex];
@@ -2609,7 +2631,7 @@ function Pokemon(id, i, b, d){
 				level: newLevel
 			}
 
-			newLevel--;
+			newLevel -= isMiniorForm ? 0.5 : 1;
 		}
 
 		return newStats;

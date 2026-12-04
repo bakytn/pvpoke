@@ -1059,7 +1059,8 @@
   ],
   "fastMoves": [
    "BITE",
-   "WATER_GUN"
+   "WATER_GUN",
+   "WATERFALL"
   ],
   "chargedMoves": [
    "AQUA_JET",
@@ -1123,7 +1124,8 @@
   ],
   "fastMoves": [
    "BITE",
-   "WATER_GUN"
+   "WATER_GUN",
+   "WATERFALL"
   ],
   "chargedMoves": [
    "AQUA_JET",
@@ -5481,7 +5483,8 @@
    "MOONBLAST",
    "PSYCHIC",
    "SWIFT",
-   "DRAINING_KISS"
+   "DRAINING_KISS",
+   "MYSTICAL_FIRE"
   ],
   "defaultIVs": {
    "cp500": [
@@ -5520,6 +5523,74 @@
    "id": "FAMILY_CLEFAIRY",
    "parent": "clefairy"
   }
+ },
+ {
+  "dex": 36,
+  "speciesName": "Clefable (Mega)",
+  "speciesId": "clefable_mega",
+  "baseStats": {
+   "atk": 253,
+   "def": 205,
+   "hp": 216
+  },
+  "types": [
+   "fairy",
+   "flying"
+  ],
+  "fastMoves": [
+   "CHARGE_BEAM",
+   "POUND",
+   "ZEN_HEADBUTT",
+   "CHARM",
+   "FAIRY_WIND"
+  ],
+  "chargedMoves": [
+   "DAZZLING_GLEAM",
+   "METEOR_MASH",
+   "MOONBLAST",
+   "PSYCHIC",
+   "SWIFT",
+   "DRAINING_KISS",
+   "MYSTICAL_FIRE"
+  ],
+  "extraChargedMoves": [
+   "MOONBLAST_PLUS"
+  ],
+  "defaultIVs": {
+   "cp500": [
+    5,
+    11,
+    14,
+    15
+   ],
+   "cp1500": [
+    14.5,
+    4,
+    15,
+    14
+   ],
+   "cp2500": [
+    24.5,
+    4,
+    13,
+    11
+   ]
+  },
+  "eliteMoves": [
+   "POUND"
+  ],
+  "searchPriority": 3,
+  "buddyDistance": 1,
+  "thirdMoveCost": 10000,
+  "released": true,
+  "family": {
+   "id": "FAMILY_CLEFAIRY",
+   "parent": "clefairy"
+  },
+  "tags": [
+   "mega",
+   "supermega"
+  ]
  },
  {
   "dex": 37,
@@ -11041,7 +11112,9 @@
   "chargedMoves": [
    "ROCK_BLAST",
    "STONE_EDGE",
-   "THUNDERBOLT"
+   "THUNDERBOLT",
+   "EARTH_POWER",
+   "ROCK_SLIDE"
   ],
   "tags": [
    "alolan",
@@ -11103,7 +11176,9 @@
   "chargedMoves": [
    "ROCK_BLAST",
    "STONE_EDGE",
-   "THUNDERBOLT"
+   "THUNDERBOLT",
+   "EARTH_POWER",
+   "ROCK_SLIDE"
   ],
   "tags": [
    "alolan",
@@ -11282,7 +11357,9 @@
   "chargedMoves": [
    "ROCK_BLAST",
    "STONE_EDGE",
-   "WILD_CHARGE"
+   "WILD_CHARGE",
+   "BRICK_BREAK",
+   "ROCK_SLIDE"
   ],
   "eliteMoves": [
    "ROLLOUT"
@@ -11342,7 +11419,9 @@
   "chargedMoves": [
    "ROCK_BLAST",
    "STONE_EDGE",
-   "WILD_CHARGE"
+   "WILD_CHARGE",
+   "BRICK_BREAK",
+   "ROCK_SLIDE"
   ],
   "eliteMoves": [
    "ROLLOUT"
@@ -12143,6 +12222,9 @@
    "SCALD",
    "DRAIN_PUNCH"
   ],
+  "extraChargedMoves": [
+   "CHILLING_WATER_PLUS"
+  ],
   "eliteMoves": [
    "SURF"
   ],
@@ -12168,7 +12250,8 @@
   },
   "tags": [
    "mega",
-   "shadoweligible"
+   "shadoweligible",
+   "supermega"
   ],
   "buddyDistance": 3,
   "thirdMoveCost": 50000,
@@ -17655,7 +17738,8 @@
    "PSYCHIC",
    "THUNDER",
    "SURF",
-   "AQUA_JET"
+   "AQUA_JET",
+   "TRIPLE_AXEL"
   ],
   "legacyMoves": [
    "QUICK_ATTACK"
@@ -17744,7 +17828,8 @@
    "PSYCHIC",
    "THUNDER",
    "SURF",
-   "AQUA_JET"
+   "AQUA_JET",
+   "TRIPLE_AXEL"
   ],
   "defaultIVs": {
    "cp500": [
@@ -17782,7 +17867,6 @@
    "id": "FAMILY_STARYU",
    "parent": "staryu_shadow"
   },
-  "searchPriority": 3,
   "tags": [
    "shadow"
   ]
@@ -17830,7 +17914,8 @@
    "PSYCHIC",
    "THUNDER",
    "SURF",
-   "AQUA_JET"
+   "AQUA_JET",
+   "TRIPLE_AXEL"
   ],
   "extraChargedMoves": [
    "LIQUIDATION_PLUS"
@@ -18208,12 +18293,15 @@
   ],
   "fastMoves": [
    "LOW_KICK",
-   "THUNDER_SHOCK"
+   "THUNDER_SHOCK",
+   "KARATE_CHOP"
   ],
   "chargedMoves": [
    "THUNDER",
    "THUNDER_PUNCH",
-   "THUNDERBOLT"
+   "THUNDERBOLT",
+   "WILD_CHARGE",
+   "CROSS_CHOP"
   ],
   "defaultIVs": {
    "cp500": [
@@ -18271,12 +18359,15 @@
   ],
   "fastMoves": [
    "LOW_KICK",
-   "THUNDER_SHOCK"
+   "THUNDER_SHOCK",
+   "KARATE_CHOP"
   ],
   "chargedMoves": [
    "THUNDER",
    "THUNDER_PUNCH",
-   "THUNDERBOLT"
+   "THUNDERBOLT",
+   "WILD_CHARGE",
+   "CROSS_CHOP"
   ],
   "defaultIVs": {
    "cp500": [
@@ -19877,7 +19968,8 @@
    "ANCIENT_POWER",
    "HYDRO_PUMP",
    "ROCK_BLAST",
-   "ROCK_SLIDE"
+   "ROCK_SLIDE",
+   "SCALD"
   ],
   "defaultIVs": {
    "cp500": [
@@ -19937,7 +20029,8 @@
    "ANCIENT_POWER",
    "HYDRO_PUMP",
    "ROCK_BLAST",
-   "ROCK_SLIDE"
+   "ROCK_SLIDE",
+   "SCALD"
   ],
   "defaultIVs": {
    "cp500": [
@@ -23921,63 +24014,6 @@
   }
  },
  {
-  "dex": 171,
-  "speciesName": "Lanturn",
-  "speciesId": "lanturnw",
-  "aliasId": "lanturn",
-  "baseStats": {
-   "atk": 146,
-   "def": 137,
-   "hp": 268
-  },
-  "types": [
-   "water",
-   "electric"
-  ],
-  "fastMoves": [
-   "CHARGE_BEAM",
-   "WATER_GUN",
-   "SPARK"
-  ],
-  "chargedMoves": [
-   "HYDRO_PUMP",
-   "THUNDER",
-   "THUNDERBOLT",
-   "SURF"
-  ],
-  "defaultIVs": {
-   "cp500": [
-    9,
-    5,
-    14,
-    15
-   ],
-   "cp1500": [
-    27,
-    5,
-    15,
-    12
-   ],
-   "cp2500": [
-    50,
-    15,
-    15,
-    15
-   ]
-  },
-  "tags": [
-   "duplicate",
-   "duplicate1500"
-  ],
-  "buddyDistance": 3,
-  "thirdMoveCost": 50000,
-  "released": false,
-  "family": {
-   "id": "FAMILY_CHINCHOU",
-   "parent": "chinchou"
-  }
- },
- {
   "dex": 172,
   "speciesName": "Pichu",
   "speciesId": "pichu",
@@ -24661,7 +24697,8 @@
   ],
   "fastMoves": [
    "CHARGE_BEAM",
-   "TACKLE"
+   "TACKLE",
+   "THUNDER_SHOCK"
   ],
   "chargedMoves": [
    "DISCHARGE",
@@ -24725,7 +24762,8 @@
   ],
   "fastMoves": [
    "CHARGE_BEAM",
-   "TACKLE"
+   "TACKLE",
+   "THUNDER_SHOCK"
   ],
   "chargedMoves": [
    "DISCHARGE",
@@ -25215,7 +25253,8 @@
   ],
   "fastMoves": [
    "COUNTER",
-   "ROCK_THROW"
+   "ROCK_THROW",
+   "LOW_KICK"
   ],
   "chargedMoves": [
    "EARTHQUAKE",
@@ -25273,7 +25312,8 @@
   ],
   "fastMoves": [
    "COUNTER",
-   "ROCK_THROW"
+   "ROCK_THROW",
+   "LOW_KICK"
   ],
   "chargedMoves": [
    "EARTHQUAKE",
@@ -30181,6 +30221,9 @@
    "FOUL_PLAY",
    "TRAILBLAZE"
   ],
+  "extraChargedMoves": [
+   "DARK_PULSE_PLUS"
+  ],
   "defaultIVs": {
    "cp500": [
     5,
@@ -30203,7 +30246,8 @@
   },
   "tags": [
    "shadoweligible",
-   "mega"
+   "mega",
+   "supermega"
   ],
   "level25CP": 2416,
   "buddyDistance": 3,
@@ -37277,7 +37321,8 @@
    "DYNAMIC_PUNCH",
    "HEAVY_SLAM",
    "SUPER_POWER",
-   "UPPER_HAND"
+   "UPPER_HAND",
+   "CHILLING_WATER"
   ],
   "defaultIVs": {
    "cp500": [
@@ -37334,7 +37379,8 @@
    "DYNAMIC_PUNCH",
    "HEAVY_SLAM",
    "SUPER_POWER",
-   "UPPER_HAND"
+   "UPPER_HAND",
+   "CHILLING_WATER"
   ],
   "defaultIVs": {
    "cp500": [
@@ -37722,6 +37768,9 @@
    "DAZZLING_GLEAM",
    "DRAIN_PUNCH"
   ],
+  "extraChargedMoves": [
+   "NIGHT_SHADE_PLUS"
+  ],
   "defaultIVs": {
    "cp500": [
     9.5,
@@ -37745,7 +37794,8 @@
   "level25CP": 1158,
   "tags": [
    "shadoweligible",
-   "mega"
+   "mega",
+   "supermega"
   ],
   "buddyDistance": 5,
   "thirdMoveCost": 75000,
@@ -37804,7 +37854,7 @@
   "tags": [
    "shadow"
   ],
-  "searchPriority": 7,
+  "searchPriority": 8,
   "buddyDistance": 5,
   "thirdMoveCost": 75000,
   "released": true
@@ -39939,7 +39989,7 @@
   },
   "buddyDistance": 3,
   "thirdMoveCost": 50000,
-  "released": false,
+  "released": true,
   "level25CP": 1323,
   "tags": [
    "shadoweligible",
@@ -42535,7 +42585,8 @@
    "CROSS_POISON",
    "ROCK_BLAST",
    "WATER_PULSE",
-   "LIQUIDATION"
+   "LIQUIDATION",
+   "ROCK_SLIDE"
   ],
   "defaultIVs": {
    "cp500": [
@@ -42590,7 +42641,8 @@
    "CROSS_POISON",
    "ROCK_BLAST",
    "WATER_PULSE",
-   "LIQUIDATION"
+   "LIQUIDATION",
+   "ROCK_SLIDE"
   ],
   "defaultIVs": {
    "cp500": [
@@ -45666,7 +45718,8 @@
    "FOCUS_BLAST",
    "STONE_EDGE",
    "ZAP_CANNON",
-   "EARTHQUAKE"
+   "EARTHQUAKE",
+   "METEOR_BEAM"
   ],
   "eliteMoves": [
    "EARTHQUAKE"
@@ -45722,7 +45775,8 @@
    "FOCUS_BLAST",
    "STONE_EDGE",
    "ZAP_CANNON",
-   "EARTHQUAKE"
+   "EARTHQUAKE",
+   "METEOR_BEAM"
   ],
   "eliteMoves": [
    "EARTHQUAKE"
@@ -45777,7 +45831,8 @@
    "BLIZZARD",
    "EARTHQUAKE",
    "FOCUS_BLAST",
-   "THUNDER"
+   "THUNDER",
+   "ICE_BEAM"
   ],
   "eliteMoves": [
    "THUNDER"
@@ -45833,7 +45888,8 @@
    "BLIZZARD",
    "EARTHQUAKE",
    "FOCUS_BLAST",
-   "THUNDER"
+   "THUNDER",
+   "ICE_BEAM"
   ],
   "eliteMoves": [
    "THUNDER"
@@ -48362,7 +48418,8 @@
    "BRAVE_BIRD",
    "CLOSE_COMBAT",
    "HEAT_WAVE",
-   "FLY"
+   "FLY",
+   "BLAZE_KICK"
   ],
   "eliteMoves": [
    "GUST"
@@ -48423,7 +48480,8 @@
    "BRAVE_BIRD",
    "CLOSE_COMBAT",
    "HEAT_WAVE",
-   "FLY"
+   "FLY",
+   "BLAZE_KICK"
   ],
   "eliteMoves": [
    "GUST"
@@ -48482,7 +48540,11 @@
    "BRAVE_BIRD",
    "CLOSE_COMBAT",
    "HEAT_WAVE",
-   "FLY"
+   "FLY",
+   "BLAZE_KICK"
+  ],
+  "extraChargedMoves": [
+   "BRAVE_BIRD_PLUS"
   ],
   "eliteMoves": [
    "GUST"
@@ -54172,7 +54234,8 @@
    "ENERGY_BALL",
    "OUTRAGE",
    "WEATHER_BALL_ICE",
-   "ICY_WIND"
+   "ICY_WIND",
+   "CHILLING_WATER"
   ],
   "defaultIVs": {
    "cp500": [
@@ -54236,7 +54299,8 @@
    "ENERGY_BALL",
    "OUTRAGE",
    "WEATHER_BALL_ICE",
-   "ICY_WIND"
+   "ICY_WIND",
+   "CHILLING_WATER"
   ],
   "defaultIVs": {
    "cp500": [
@@ -54294,7 +54358,8 @@
    "ENERGY_BALL",
    "OUTRAGE",
    "WEATHER_BALL_ICE",
-   "ICY_WIND"
+   "ICY_WIND",
+   "CHILLING_WATER"
   ],
   "defaultIVs": {
    "cp500": [
@@ -54468,7 +54533,11 @@
    "FLASH_CANNON",
    "WILD_CHARGE",
    "ZAP_CANNON",
-   "MIRROR_SHOT"
+   "MIRROR_SHOT",
+   "MAGNET_BOMB"
+  ],
+  "eliteMoves": [
+   "MAGNET_BOMB"
   ],
   "defaultIVs": {
    "cp500": [
@@ -54529,7 +54598,11 @@
    "FLASH_CANNON",
    "WILD_CHARGE",
    "ZAP_CANNON",
-   "MIRROR_SHOT"
+   "MIRROR_SHOT",
+   "MAGNET_BOMB"
+  ],
+  "eliteMoves": [
+   "MAGNET_BOMB"
   ],
   "defaultIVs": {
    "cp500": [
@@ -57857,26 +57930,27 @@
   ],
   "defaultIVs": {
    "cp500": [
-    6,
-    4,
-    10,
-    9
+    5.5,
+    11,
+    15,
+    14
    ],
    "cp1500": [
-    17,
-    4,
+    16.5,
     12,
-    15
+    10,
+    14
    ],
    "cp2500": [
-    28.5,
-    4,
+    27.5,
     12,
+    11,
     12
    ]
   },
   "tags": [
-   "mythical"
+   "mythical",
+   "untradeable"
   ],
   "buddyDistance": 20,
   "thirdMoveCost": 100000,
@@ -57926,26 +58000,27 @@
   ],
   "defaultIVs": {
    "cp500": [
-    5.5,
-    4,
-    4,
+    5,
+    14,
+    13,
     14
    ],
    "cp1500": [
-    15.5,
-    4,
-    13,
-    9
+    15,
+    10,
+    14,
+    10
    ],
    "cp2500": [
-    25.5,
-    4,
+    24.5,
     13,
+    14,
     14
    ]
   },
   "tags": [
-   "mythical"
+   "mythical",
+   "untradeable"
   ],
   "buddyDistance": 20,
   "thirdMoveCost": 100000,
@@ -65483,13 +65558,15 @@
   ],
   "fastMoves": [
    "WATER_GUN",
-   "ROCK_THROW"
+   "ROCK_THROW",
+   "LOW_KICK"
   ],
   "chargedMoves": [
    "SURF",
    "ANCIENT_POWER",
    "BODY_SLAM",
-   "LIQUIDATION"
+   "LIQUIDATION",
+   "ROCK_SLIDE"
   ],
   "defaultIVs": {
    "cp500": [
@@ -65545,13 +65622,15 @@
   ],
   "fastMoves": [
    "WATER_GUN",
-   "ROCK_THROW"
+   "ROCK_THROW",
+   "LOW_KICK"
   ],
   "chargedMoves": [
    "SURF",
    "ANCIENT_POWER",
    "BODY_SLAM",
-   "LIQUIDATION"
+   "LIQUIDATION",
+   "ROCK_SLIDE"
   ],
   "defaultIVs": {
    "cp500": [
@@ -66163,13 +66242,17 @@
   ],
   "fastMoves": [
    "SHADOW_CLAW",
-   "SNARL"
+   "SNARL",
+   "SUCKER_PUNCH"
   ],
   "chargedMoves": [
    "FOUL_PLAY",
    "SLUDGE_BOMB",
    "FLAMETHROWER",
    "NIGHT_SHADE"
+  ],
+  "eliteMoves": [
+   "SUCKER_PUNCH"
   ],
   "defaultIVs": {
    "cp500": [
@@ -66197,6 +66280,7 @@
     15
    ]
   },
+  "searchPriority": 4,
   "buddyDistance": 5,
   "thirdMoveCost": 75000,
   "released": true,
@@ -69008,12 +69092,15 @@
   ],
   "fastMoves": [
    "ACID",
-   "SPARK"
+   "SPARK",
+   "VOLT_SWITCH"
   ],
   "chargedMoves": [
    "CRUNCH",
    "THUNDERBOLT",
-   "DISCHARGE"
+   "DISCHARGE",
+   "LUNGE",
+   "AQUA_TAIL"
   ],
   "defaultIVs": {
    "cp500": [
@@ -69069,7 +69156,9 @@
    "THUNDERBOLT",
    "ACID_SPRAY",
    "DRAGON_CLAW",
-   "LIQUIDATION"
+   "LIQUIDATION",
+   "LUNGE",
+   "PSYCHIC_FANGS"
   ],
   "eliteMoves": [
    "VOLT_SWITCH"
@@ -69998,7 +70087,8 @@
    "ICE_PUNCH",
    "SURF",
    "PLAY_ROUGH",
-   "LIQUIDATION"
+   "LIQUIDATION",
+   "BRICK_BREAK"
   ],
   "defaultIVs": {
    "cp500": [
@@ -72436,12 +72526,14 @@
    ]
   },
   "tags": [
-   "legendary"
+   "legendary",
+   "shadoweligible"
   ],
   "searchPriority": 2,
   "buddyDistance": 20,
   "thirdMoveCost": 100000,
-  "released": true
+  "released": true,
+  "level25CP": 2551
  },
  {
   "dex": 644,
@@ -75420,7 +75512,8 @@
   "chargedMoves": [
    "FLAME_CHARGE",
    "FLAMETHROWER",
-   "CRUNCH"
+   "CRUNCH",
+   "SWIFT"
   ],
   "defaultIVs": {
    "cp500": [
@@ -75482,7 +75575,8 @@
    "FLAME_CHARGE",
    "SOLAR_BEAM",
    "DARK_PULSE",
-   "OVERHEAT"
+   "OVERHEAT",
+   "SWIFT"
   ],
   "defaultIVs": {
    "cp500": [
@@ -75841,7 +75935,11 @@
    "evolutions": [
     "pangoro"
    ]
-  }
+  },
+  "level25CP": 864,
+  "tags": [
+   "shadoweligible"
+  ]
  },
  {
   "dex": 675,
@@ -75895,7 +75993,11 @@
   "family": {
    "id": "FAMILY_PANCHAM",
    "parent": "pancham"
-  }
+  },
+  "level25CP": 1790,
+  "tags": [
+   "shadoweligible"
+  ]
  },
  {
   "dex": 676,
@@ -77432,7 +77534,8 @@
    "STOMP",
    "ANCIENT_POWER",
    "DRAGON_CLAW",
-   "ROCK_TOMB"
+   "ROCK_TOMB",
+   "PSYCHIC_FANGS"
   ],
   "defaultIVs": {
    "cp500": [
@@ -77489,7 +77592,8 @@
    "STOMP",
    "ANCIENT_POWER",
    "DRAGON_CLAW",
-   "ROCK_TOMB"
+   "ROCK_TOMB",
+   "PSYCHIC_FANGS"
   ],
   "defaultIVs": {
    "cp500": [
@@ -79083,7 +79187,8 @@
    "EARTHQUAKE",
    "BODY_SLAM",
    "MIRROR_COAT",
-   "ICY_WIND"
+   "ICY_WIND",
+   "CHILLING_WATER"
   ],
   "defaultIVs": {
    "cp500": [
@@ -82619,7 +82724,11 @@
    "evolutions": [
     "lurantis"
    ]
-  }
+  },
+  "level25CP": 390,
+  "tags": [
+   "shadoweligible"
+  ]
  },
  {
   "dex": 754,
@@ -82678,7 +82787,11 @@
   "family": {
    "id": "FAMILY_FOMANTIS",
    "parent": "fomantis"
-  }
+  },
+  "level25CP": 1460,
+  "tags": [
+   "shadoweligible"
+  ]
  },
  {
   "dex": 755,
@@ -83574,7 +83687,11 @@
    "evolutions": [
     "golisopod"
    ]
-  }
+  },
+  "level25CP": 247,
+  "tags": [
+   "shadoweligible"
+  ]
  },
  {
   "dex": 768,
@@ -83632,65 +83749,11 @@
   "family": {
    "id": "FAMILY_WIMPOD",
    "parent": "wimpod"
-  }
- },
- {
-  "dex": 768,
-  "speciesName": "Golisopod",
-  "speciesId": "golisopodsh",
-  "baseStats": {
-   "atk": 218,
-   "def": 226,
-   "hp": 181
   },
-  "types": [
-   "bug",
-   "water"
-  ],
-  "fastMoves": [
-   "FURY_CUTTER",
-   "METAL_CLAW",
-   "WATERFALL",
-   "SHADOW_CLAW"
-  ],
-  "chargedMoves": [
-   "X_SCISSOR",
-   "AQUA_JET",
-   "AERIAL_ACE",
-   "LIQUIDATION",
-   "RAZOR_SHELL"
-  ],
-  "defaultIVs": {
-   "cp500": [
-    6,
-    6,
-    15,
-    14
-   ],
-   "cp1500": [
-    17.5,
-    4,
-    15,
-    13
-   ],
-   "cp2500": [
-    29,
-    5,
-    13,
-    15
-   ]
-  },
+  "level25CP": 1967,
   "tags": [
-   "duplicate",
-   "duplicate1500"
-  ],
-  "buddyDistance": 1,
-  "thirdMoveCost": 10000,
-  "released": true,
-  "family": {
-   "id": "FAMILY_WIMPOD",
-   "parent": "wimpod"
-  }
+   "shadoweligible"
+  ]
  },
  {
   "dex": 769,
@@ -83744,7 +83807,11 @@
    "evolutions": [
     "palossand"
    ]
-  }
+  },
+  "level25CP": 702,
+  "tags": [
+   "shadoweligible"
+  ]
  },
  {
   "dex": 770,
@@ -83768,7 +83835,8 @@
    "SAND_TOMB",
    "SHADOW_BALL",
    "EARTH_POWER",
-   "SCORCHING_SANDS"
+   "SCORCHING_SANDS",
+   "CHILLING_WATER"
   ],
   "defaultIVs": {
    "cp500": [
@@ -83802,7 +83870,11 @@
   "family": {
    "id": "FAMILY_SANDYGAST",
    "parent": "sandygast"
-  }
+  },
+  "level25CP": 1490,
+  "tags": [
+   "shadoweligible"
+  ]
  },
  {
   "dex": 771,
@@ -83818,7 +83890,8 @@
    "none"
   ],
   "fastMoves": [
-   "COUNTER"
+   "COUNTER",
+   "SOAK"
   ],
   "chargedMoves": [
    "MIRROR_COAT"
@@ -83849,9 +83922,10 @@
     15
    ]
   },
+  "searchPriority": 4,
   "buddyDistance": 3,
   "thirdMoveCost": 75000,
-  "released": false
+  "released": true
  },
  {
   "dex": 772,
@@ -84773,6 +84847,7 @@
   "dex": 774,
   "speciesName": "Minior (Core)",
   "speciesId": "minior_core",
+  "originalFormId": "minior_core",
   "baseStats": {
    "atk": 218,
    "def": 131,
@@ -84819,12 +84894,20 @@
   },
   "buddyDistance": 3,
   "thirdMoveCost": 50000,
-  "released": false
+  "released": true,
+  "formChange": {
+   "type": "set",
+   "trigger": "battle_start",
+   "alternativeFormId": "minior_meteor",
+   "resetOnSwitch": false
+  },
+  "searchPriority": 4
  },
  {
   "dex": 774,
   "speciesName": "Minior (Meteor)",
   "speciesId": "minior_meteor",
+  "originalFormId": "minior_meteor",
   "baseStats": {
    "atk": 116,
    "def": 194,
@@ -84851,8 +84934,8 @@
     15
    ],
    "cp1500": [
-    45.5,
-    4,
+    44,
+    5,
     14,
     13
    ],
@@ -84871,7 +84954,15 @@
   },
   "buddyDistance": 3,
   "thirdMoveCost": 50000,
-  "released": false
+  "released": false,
+  "formChange": {
+   "type": "set",
+   "trigger": "hp",
+   "amount": 0.5,
+   "alternativeFormId": "minior_core",
+   "resetOnSwitch": false,
+   "animationTime": 5000
+  }
  },
  {
   "dex": 775,
@@ -85065,8 +85156,8 @@
    ],
    "cp1500": [
     25,
-    5,
-    13,
+    4,
+    14,
     15
    ],
    "cp2500": [
@@ -85232,7 +85323,8 @@
    "OUTRAGE",
    "DRAGON_PULSE",
    "FLY",
-   "SWIFT"
+   "SWIFT",
+   "HEAT_WAVE"
   ],
   "defaultIVs": {
    "cp500": [
@@ -87100,7 +87192,7 @@
   "tags": [
    "mythical"
   ],
-  "searchPriority": 7,
+  "searchPriority": 10,
   "buddyDistance": 20,
   "thirdMoveCost": 100000,
   "released": true,
@@ -88727,11 +88819,14 @@
   ],
   "fastMoves": [
    "SPARK",
-   "BITE"
+   "BITE",
+   "VOLT_SWITCH"
   ],
   "chargedMoves": [
    "CRUNCH",
-   "THUNDER"
+   "THUNDER",
+   "DIG",
+   "PSYCHIC_FANGS"
   ],
   "defaultIVs": {
    "cp500": [
@@ -91491,6 +91586,14 @@
     15,
     15
    ]
+  },
+  "formChange": {
+   "type": "toggle",
+   "trigger": "charged_move",
+   "moveId": "ANY",
+   "defaultFormId": "morpeko_full_belly",
+   "alternativeFormId": "morpeko_full_belly",
+   "resetOnSwitch": true
   },
   "buddyDistance": 3,
   "thirdMoveCost": 50000,
@@ -95157,7 +95260,8 @@
   "chargedMoves": [
    "ROCK_BLAST",
    "ROCK_TOMB",
-   "ANCIENT_POWER"
+   "ANCIENT_POWER",
+   "DYNAMIC_PUNCH"
   ],
   "defaultIVs": {
    "cp500": [
@@ -95817,7 +95921,7 @@
   },
   "buddyDistance": 5,
   "thirdMoveCost": 75000,
-  "released": false,
+  "released": true,
   "family": {
    "id": "FAMILY_BRAMBLIN",
    "evolutions": [
@@ -95875,7 +95979,7 @@
   },
   "buddyDistance": 5,
   "thirdMoveCost": 75000,
-  "released": false,
+  "released": true,
   "family": {
    "id": "FAMILY_BRAMBLIN",
    "parent": "bramblin"
@@ -97347,7 +97451,8 @@
   "chargedMoves": [
    "AERIAL_ACE",
    "BRAVE_BIRD",
-   "UPPER_HAND"
+   "UPPER_HAND",
+   "TRIPLE_AXEL"
   ],
   "defaultIVs": {
    "cp500": [
@@ -98049,7 +98154,11 @@
    "IRON_HEAD",
    "X_SCISSOR",
    "FOCUS_BLAST",
-   "FOUL_PLAY"
+   "FOUL_PLAY",
+   "KOWTOW_CLEAVE"
+  ],
+  "eliteMoves": [
+   "KOWTOW_CLEAVE"
   ],
   "defaultIVs": {
    "cp500": [
@@ -98071,6 +98180,9 @@
     15
    ]
   },
+  "nicknames": [
+   "gambit"
+  ],
   "searchPriority": 3,
   "buddyDistance": 5,
   "thirdMoveCost": 75000,
@@ -100175,18 +100287,855 @@
   ],
   "levelFloor": 15
  },
- {"dex":609,"speciesId":"chandelure_mega","speciesName":"Chandelure (Mega)","baseStats":{"atk":335,"def":227,"hp":155},"types":["ghost","fire"],"fastMoves":["HEX","FIRE_SPIN","INCINERATE","ASTONISH"],"chargedMoves":["ENERGY_BALL","SHADOW_BALL","OVERHEAT","FLAME_CHARGE","POLTERGEIST"],"eliteMoves":["POLTERGEIST"],"extraChargedMoves":["OMINOUS_WIND_PLUS"],"defaultIVs":{"cp500":[4.5,4,9,10],"cp1500":[12.5,4,7,13],"cp2500":[20.5,4,13,14]},"buddyDistance":5,"thirdMoveCost":75000,"released":true,"family":{"id":"FAMILY_LITWICK","parent":"lampent"},"level25CP":2030,"tags":["shadoweligible","mega","supermega","include1500","include2500"]},
- {"dex":644,"speciesId":"zekrom_shadow","speciesName":"Zekrom (Shadow)","baseStats":{"atk":275,"def":211,"hp":205},"types":["dragon","electric"],"fastMoves":["DRAGON_BREATH","CHARGE_BEAM"],"chargedMoves":["OUTRAGE","WILD_CHARGE","FLASH_CANNON","CRUNCH","FUSION_BOLT"],"eliteMoves":["FUSION_BOLT"],"defaultIVs":{"cp500":[4.5,14,15,12],"cp1500":[13.5,7,11,14],"cp2500":[22.5,6,14,12]},"tags":["legendary","shadow"],"searchPriority":2,"buddyDistance":20,"thirdMoveCost":100000,"released":true},
- {"dex":674,"speciesName":"Pancham (Shadow)","speciesId":"pancham_shadow","baseStats":{"atk":145,"def":107,"hp":167},"types":["fighting","none"],"fastMoves":["LOW_KICK","TACKLE"],"chargedMoves":["LOW_SWEEP","CRUNCH","BODY_SLAM"],"defaultIVs":{"cp500":[12.5,6,15,13],"cp1500":[47.5,4,13,13],"cp2500":[50,15,15,15],"cp1500l40":[40,15,15,15]},"buddyDistance":3,"thirdMoveCost":50000,"released":true,"family":{"id":"FAMILY_PANCHAM","evolutions":["pangoro_shadow"]},"tags":["shadow"]},
- {"dex":675,"speciesName":"Pangoro (Shadow)","speciesId":"pangoro_shadow","baseStats":{"atk":226,"def":146,"hp":216},"types":["fighting","dark"],"fastMoves":["LOW_KICK","SNARL","BULLET_PUNCH","KARATE_CHOP"],"chargedMoves":["CLOSE_COMBAT","NIGHT_SLASH","IRON_HEAD","ROCK_SLIDE"],"defaultIVs":{"cp500":[6.5,6,14,14],"cp1500":[19,4,15,14],"cp2500":[33,4,15,15]},"searchPriority":5,"buddyDistance":3,"thirdMoveCost":50000,"released":true,"family":{"id":"FAMILY_PANCHAM","parent":"pancham_shadow"},"tags":["shadow"]},
- {"dex":705,"speciesName":"Sliggoo (Hisuian)","speciesId":"sliggoo_hisuian","baseStats":{"atk":153,"def":190,"hp":151},"types":["dragon","steel"],"fastMoves":["WATER_GUN","TACKLE"],"chargedMoves":["DRAGON_PULSE","SLUDGE_WAVE","WATER_PULSE","HEAVY_SLAM"],"defaultIVs":{"cp500":[10,4,8,10],"cp1500":[29,4,14,15],"cp2500":[50,15,15,15]},"tags":["hisuian"],"buddyDistance":5,"thirdMoveCost":75000,"released":false,"family":{"id":"FAMILY_GOOMY","parent":"goomy","evolutions":["goodra"]},"searchPriority":4},
- {"dex":706,"speciesName":"Goodra (Hisuian)","speciesId":"goodra_hisuian","baseStats":{"atk":211,"def":255,"hp":190},"types":["dragon","steel"],"fastMoves":["WATER_GUN","DRAGON_TAIL","IRON_TAIL"],"chargedMoves":["DRACO_METEOR","SLUDGE_WAVE","HYDRO_PUMP","HEAVY_SLAM"],"defaultIVs":{"cp500":[6,4,8,4],"cp1500":[16.5,5,15,15],"cp2500":[28,4,10,14]},"tags":["hisuian"],"searchPriority":6,"buddyDistance":5,"thirdMoveCost":75000,"released":false,"family":{"id":"FAMILY_GOOMY","parent":"sliggoo"}},
- {"dex":753,"speciesName":"Fomantis (Shadow)","speciesId":"fomantis_shadow","baseStats":{"atk":100,"def":64,"hp":120},"types":["grass","none"],"fastMoves":["RAZOR_LEAF","FURY_CUTTER","LEAFAGE"],"chargedMoves":["LEAF_BLADE","ENERGY_BALL","GRASS_KNOT","TRAILBLAZE"],"defaultIVs":{"cp500":[26.5,4,14,13],"cp1500":[50,15,15,15],"cp2500":[50,15,15,15]},"buddyDistance":3,"thirdMoveCost":50000,"released":true,"family":{"id":"FAMILY_FOMANTIS","evolutions":["lurantis_shadow"]},"tags":["shadow"]},
- {"dex":754,"speciesName":"Lurantis (Shadow)","speciesId":"lurantis_shadow","baseStats":{"atk":192,"def":169,"hp":172},"types":["grass","none"],"fastMoves":["RAZOR_LEAF","FURY_CUTTER","LEAFAGE"],"chargedMoves":["LEAF_BLADE","LEAF_STORM","SUPER_POWER","X_SCISSOR","TRAILBLAZE"],"defaultIVs":{"cp500":[8,4,15,7],"cp1500":[23,5,15,14],"cp2500":[48,4,15,14],"cp2500l40":[40,15,15,15]},"buddyDistance":3,"thirdMoveCost":50000,"released":true,"family":{"id":"FAMILY_FOMANTIS","parent":"fomantis_shadow"},"tags":["shadow"]},
- {"dex":767,"speciesName":"Wimpod (Shadow)","speciesId":"wimpod_shadow","baseStats":{"atk":67,"def":74,"hp":93},"types":["bug","water"],"fastMoves":["STRUGGLE_BUG"],"chargedMoves":["BUG_BUZZ"],"defaultIVs":{"cp500":[49,6,15,15],"cp1500":[50,15,15,15],"cp2500":[50,15,15,15],"cp500l40":[40,15,14,15]},"buddyDistance":1,"thirdMoveCost":10000,"released":true,"family":{"id":"FAMILY_WIMPOD","evolutions":["golisopod_shadow"]},"tags":["shadow"]},
- {"dex":768,"speciesName":"Golisopod (Shadow)","speciesId":"golisopod_shadow","baseStats":{"atk":218,"def":226,"hp":181},"types":["bug","water"],"fastMoves":["FURY_CUTTER","METAL_CLAW","WATERFALL","SHADOW_CLAW"],"chargedMoves":["X_SCISSOR","AQUA_JET","AERIAL_ACE","LIQUIDATION","RAZOR_SHELL"],"defaultIVs":{"cp500":[6,6,15,14],"cp1500":[17.5,4,15,13],"cp2500":[29,5,13,15]},"nicknames":["pod"],"searchPriority":6,"buddyDistance":1,"thirdMoveCost":10000,"released":true,"family":{"id":"FAMILY_WIMPOD","parent":"wimpod_shadow"},"tags":["shadow"]},
- {"dex":769,"speciesName":"Sandygast (Shadow)","speciesId":"sandygast_shadow","baseStats":{"atk":120,"def":118,"hp":146},"types":["ghost","ground"],"fastMoves":["ASTONISH","MUD_SHOT","SAND_ATTACK"],"chargedMoves":["SAND_TOMB","SHADOW_BALL","EARTH_POWER","SCORCHING_SANDS"],"defaultIVs":{"cp500":[15.5,5,13,14],"cp1500":[50,15,15,15],"cp2500":[50,15,15,15]},"buddyDistance":3,"thirdMoveCost":50000,"released":true,"family":{"id":"FAMILY_SANDYGAST","evolutions":["palossand_shadow"]},"tags":["shadow"]},
- {"dex":770,"speciesName":"Palossand (Shadow)","speciesId":"palossand_shadow","baseStats":{"atk":178,"def":178,"hp":198},"types":["ghost","ground"],"fastMoves":["ASTONISH","MUD_SHOT","SAND_ATTACK"],"chargedMoves":["SAND_TOMB","SHADOW_BALL","EARTH_POWER","SCORCHING_SANDS"],"defaultIVs":{"cp500":[8,4,10,5],"cp1500":[23,4,14,12],"cp2500":[47,4,13,15],"cp2500l40":[40,15,15,15]},"buddyDistance":3,"thirdMoveCost":50000,"released":true,"family":{"id":"FAMILY_SANDYGAST","parent":"sandygast_shadow"},"tags":["shadow"]},
- {"dex":609,"speciesId":"chandelure_mega_ast","speciesName":"Chandelure (Mega) - Astonish","baseStats":{"atk":335,"def":227,"hp":155},"types":["ghost","fire"],"fastMoves":["HEX","FIRE_SPIN","INCINERATE","ASTONISH"],"chargedMoves":["ENERGY_BALL","SHADOW_BALL","OVERHEAT","FLAME_CHARGE","POLTERGEIST"],"eliteMoves":["POLTERGEIST"],"extraChargedMoves":["OMINOUS_WIND_PLUS"],"defaultIVs":{"cp500":[4.5,4,9,10],"cp1500":[12.5,4,7,13],"cp2500":[20.5,4,13,14]},"buddyDistance":5,"thirdMoveCost":75000,"released":true,"family":{"id":"FAMILY_LITWICK","parent":"lampent"},"level25CP":2030,"tags":["mega","supermega","duplicate","include1500","include2500"],"aliasId":"chandelure_mega"},
- {"dex":609,"speciesId":"chandelure_mega_hex","speciesName":"Chandelure (Mega) - Hex","baseStats":{"atk":335,"def":227,"hp":155},"types":["ghost","fire"],"fastMoves":["HEX","FIRE_SPIN","INCINERATE","ASTONISH"],"chargedMoves":["ENERGY_BALL","SHADOW_BALL","OVERHEAT","FLAME_CHARGE","POLTERGEIST"],"eliteMoves":["POLTERGEIST"],"extraChargedMoves":["OMINOUS_WIND_PLUS"],"defaultIVs":{"cp500":[4.5,4,9,10],"cp1500":[12.5,4,7,13],"cp2500":[20.5,4,13,14]},"buddyDistance":5,"thirdMoveCost":75000,"released":true,"family":{"id":"FAMILY_LITWICK","parent":"lampent"},"level25CP":2030,"tags":["mega","supermega","duplicate","include1500","include2500"],"aliasId":"chandelure_mega"}
+ {
+  "dex": 609,
+  "speciesId": "chandelure_mega",
+  "speciesName": "Chandelure (Mega)",
+  "baseStats": {
+   "atk": 335,
+   "def": 227,
+   "hp": 155
+  },
+  "types": [
+   "ghost",
+   "fire"
+  ],
+  "fastMoves": [
+   "HEX",
+   "FIRE_SPIN",
+   "INCINERATE",
+   "ASTONISH"
+  ],
+  "chargedMoves": [
+   "ENERGY_BALL",
+   "SHADOW_BALL",
+   "OVERHEAT",
+   "FLAME_CHARGE",
+   "POLTERGEIST"
+  ],
+  "eliteMoves": [
+   "POLTERGEIST"
+  ],
+  "extraChargedMoves": [
+   "OMINOUS_WIND_PLUS"
+  ],
+  "defaultIVs": {
+   "cp500": [
+    4.5,
+    4,
+    9,
+    10
+   ],
+   "cp1500": [
+    12.5,
+    4,
+    7,
+    13
+   ],
+   "cp2500": [
+    20.5,
+    4,
+    13,
+    14
+   ]
+  },
+  "buddyDistance": 5,
+  "thirdMoveCost": 75000,
+  "released": true,
+  "family": {
+   "id": "FAMILY_LITWICK",
+   "parent": "lampent"
+  },
+  "level25CP": 2030,
+  "tags": [
+   "shadoweligible",
+   "mega",
+   "supermega",
+   "include1500",
+   "include2500"
+  ]
+ },
+ {
+  "dex": 644,
+  "speciesId": "zekrom_shadow",
+  "speciesName": "Zekrom (Shadow)",
+  "baseStats": {
+   "atk": 275,
+   "def": 211,
+   "hp": 205
+  },
+  "types": [
+   "dragon",
+   "electric"
+  ],
+  "fastMoves": [
+   "DRAGON_BREATH",
+   "CHARGE_BEAM"
+  ],
+  "chargedMoves": [
+   "OUTRAGE",
+   "WILD_CHARGE",
+   "FLASH_CANNON",
+   "CRUNCH",
+   "FUSION_BOLT"
+  ],
+  "eliteMoves": [
+   "FUSION_BOLT"
+  ],
+  "defaultIVs": {
+   "cp500": [
+    4.5,
+    14,
+    15,
+    12
+   ],
+   "cp1500": [
+    13.5,
+    7,
+    11,
+    14
+   ],
+   "cp2500": [
+    22.5,
+    6,
+    14,
+    12
+   ]
+  },
+  "tags": [
+   "legendary",
+   "shadow"
+  ],
+  "searchPriority": 2,
+  "buddyDistance": 20,
+  "thirdMoveCost": 100000,
+  "released": true
+ },
+ {
+  "dex": 674,
+  "speciesName": "Pancham (Shadow)",
+  "speciesId": "pancham_shadow",
+  "baseStats": {
+   "atk": 145,
+   "def": 107,
+   "hp": 167
+  },
+  "types": [
+   "fighting",
+   "none"
+  ],
+  "fastMoves": [
+   "LOW_KICK",
+   "TACKLE"
+  ],
+  "chargedMoves": [
+   "LOW_SWEEP",
+   "CRUNCH",
+   "BODY_SLAM"
+  ],
+  "defaultIVs": {
+   "cp500": [
+    12.5,
+    6,
+    15,
+    13
+   ],
+   "cp1500": [
+    47.5,
+    4,
+    13,
+    13
+   ],
+   "cp2500": [
+    50,
+    15,
+    15,
+    15
+   ],
+   "cp1500l40": [
+    40,
+    15,
+    15,
+    15
+   ]
+  },
+  "buddyDistance": 3,
+  "thirdMoveCost": 50000,
+  "released": true,
+  "family": {
+   "id": "FAMILY_PANCHAM",
+   "evolutions": [
+    "pangoro_shadow"
+   ]
+  },
+  "tags": [
+   "shadow"
+  ]
+ },
+ {
+  "dex": 675,
+  "speciesName": "Pangoro (Shadow)",
+  "speciesId": "pangoro_shadow",
+  "baseStats": {
+   "atk": 226,
+   "def": 146,
+   "hp": 216
+  },
+  "types": [
+   "fighting",
+   "dark"
+  ],
+  "fastMoves": [
+   "LOW_KICK",
+   "SNARL",
+   "BULLET_PUNCH",
+   "KARATE_CHOP"
+  ],
+  "chargedMoves": [
+   "CLOSE_COMBAT",
+   "NIGHT_SLASH",
+   "IRON_HEAD",
+   "ROCK_SLIDE"
+  ],
+  "defaultIVs": {
+   "cp500": [
+    6.5,
+    6,
+    14,
+    14
+   ],
+   "cp1500": [
+    19,
+    4,
+    15,
+    14
+   ],
+   "cp2500": [
+    33,
+    4,
+    15,
+    15
+   ]
+  },
+  "searchPriority": 5,
+  "buddyDistance": 3,
+  "thirdMoveCost": 50000,
+  "released": true,
+  "family": {
+   "id": "FAMILY_PANCHAM",
+   "parent": "pancham_shadow"
+  },
+  "tags": [
+   "shadow"
+  ]
+ },
+ {
+  "dex": 705,
+  "speciesName": "Sliggoo (Hisuian)",
+  "speciesId": "sliggoo_hisuian",
+  "baseStats": {
+   "atk": 153,
+   "def": 190,
+   "hp": 151
+  },
+  "types": [
+   "dragon",
+   "steel"
+  ],
+  "fastMoves": [
+   "WATER_GUN",
+   "TACKLE"
+  ],
+  "chargedMoves": [
+   "DRAGON_PULSE",
+   "SLUDGE_WAVE",
+   "WATER_PULSE",
+   "HEAVY_SLAM"
+  ],
+  "defaultIVs": {
+   "cp500": [
+    10,
+    4,
+    8,
+    10
+   ],
+   "cp1500": [
+    29,
+    4,
+    14,
+    15
+   ],
+   "cp2500": [
+    50,
+    15,
+    15,
+    15
+   ]
+  },
+  "tags": [
+   "hisuian"
+  ],
+  "buddyDistance": 5,
+  "thirdMoveCost": 75000,
+  "released": true,
+  "family": {
+   "id": "FAMILY_GOOMY",
+   "parent": "goomy",
+   "evolutions": [
+    "goodra"
+   ]
+  },
+  "searchPriority": 4
+ },
+ {
+  "dex": 706,
+  "speciesName": "Goodra (Hisuian)",
+  "speciesId": "goodra_hisuian",
+  "baseStats": {
+   "atk": 211,
+   "def": 255,
+   "hp": 190
+  },
+  "types": [
+   "dragon",
+   "steel"
+  ],
+  "fastMoves": [
+   "WATER_GUN",
+   "DRAGON_TAIL",
+   "IRON_TAIL"
+  ],
+  "chargedMoves": [
+   "DRACO_METEOR",
+   "SLUDGE_WAVE",
+   "HYDRO_PUMP",
+   "HEAVY_SLAM"
+  ],
+  "defaultIVs": {
+   "cp500": [
+    6,
+    4,
+    8,
+    4
+   ],
+   "cp1500": [
+    16.5,
+    5,
+    15,
+    15
+   ],
+   "cp2500": [
+    28,
+    4,
+    10,
+    14
+   ]
+  },
+  "tags": [
+   "hisuian"
+  ],
+  "searchPriority": 6,
+  "buddyDistance": 5,
+  "thirdMoveCost": 75000,
+  "released": true,
+  "family": {
+   "id": "FAMILY_GOOMY",
+   "parent": "sliggoo"
+  }
+ },
+ {
+  "dex": 753,
+  "speciesName": "Fomantis (Shadow)",
+  "speciesId": "fomantis_shadow",
+  "baseStats": {
+   "atk": 100,
+   "def": 64,
+   "hp": 120
+  },
+  "types": [
+   "grass",
+   "none"
+  ],
+  "fastMoves": [
+   "RAZOR_LEAF",
+   "FURY_CUTTER",
+   "LEAFAGE"
+  ],
+  "chargedMoves": [
+   "LEAF_BLADE",
+   "ENERGY_BALL",
+   "GRASS_KNOT",
+   "TRAILBLAZE"
+  ],
+  "defaultIVs": {
+   "cp500": [
+    26.5,
+    4,
+    14,
+    13
+   ],
+   "cp1500": [
+    50,
+    15,
+    15,
+    15
+   ],
+   "cp2500": [
+    50,
+    15,
+    15,
+    15
+   ]
+  },
+  "buddyDistance": 3,
+  "thirdMoveCost": 50000,
+  "released": true,
+  "family": {
+   "id": "FAMILY_FOMANTIS",
+   "evolutions": [
+    "lurantis_shadow"
+   ]
+  },
+  "tags": [
+   "shadow"
+  ]
+ },
+ {
+  "dex": 754,
+  "speciesName": "Lurantis (Shadow)",
+  "speciesId": "lurantis_shadow",
+  "baseStats": {
+   "atk": 192,
+   "def": 169,
+   "hp": 172
+  },
+  "types": [
+   "grass",
+   "none"
+  ],
+  "fastMoves": [
+   "RAZOR_LEAF",
+   "FURY_CUTTER",
+   "LEAFAGE"
+  ],
+  "chargedMoves": [
+   "LEAF_BLADE",
+   "LEAF_STORM",
+   "SUPER_POWER",
+   "X_SCISSOR",
+   "TRAILBLAZE"
+  ],
+  "defaultIVs": {
+   "cp500": [
+    8,
+    4,
+    15,
+    7
+   ],
+   "cp1500": [
+    23,
+    5,
+    15,
+    14
+   ],
+   "cp2500": [
+    48,
+    4,
+    15,
+    14
+   ],
+   "cp2500l40": [
+    40,
+    15,
+    15,
+    15
+   ]
+  },
+  "buddyDistance": 3,
+  "thirdMoveCost": 50000,
+  "released": true,
+  "family": {
+   "id": "FAMILY_FOMANTIS",
+   "parent": "fomantis_shadow"
+  },
+  "tags": [
+   "shadow"
+  ]
+ },
+ {
+  "dex": 767,
+  "speciesName": "Wimpod (Shadow)",
+  "speciesId": "wimpod_shadow",
+  "baseStats": {
+   "atk": 67,
+   "def": 74,
+   "hp": 93
+  },
+  "types": [
+   "bug",
+   "water"
+  ],
+  "fastMoves": [
+   "STRUGGLE_BUG"
+  ],
+  "chargedMoves": [
+   "BUG_BUZZ"
+  ],
+  "defaultIVs": {
+   "cp500": [
+    49,
+    6,
+    15,
+    15
+   ],
+   "cp1500": [
+    50,
+    15,
+    15,
+    15
+   ],
+   "cp2500": [
+    50,
+    15,
+    15,
+    15
+   ],
+   "cp500l40": [
+    40,
+    15,
+    14,
+    15
+   ]
+  },
+  "buddyDistance": 1,
+  "thirdMoveCost": 10000,
+  "released": true,
+  "family": {
+   "id": "FAMILY_WIMPOD",
+   "evolutions": [
+    "golisopod_shadow"
+   ]
+  },
+  "tags": [
+   "shadow"
+  ]
+ },
+ {
+  "dex": 768,
+  "speciesName": "Golisopod (Shadow)",
+  "speciesId": "golisopod_shadow",
+  "baseStats": {
+   "atk": 218,
+   "def": 226,
+   "hp": 181
+  },
+  "types": [
+   "bug",
+   "water"
+  ],
+  "fastMoves": [
+   "FURY_CUTTER",
+   "METAL_CLAW",
+   "WATERFALL",
+   "SHADOW_CLAW"
+  ],
+  "chargedMoves": [
+   "X_SCISSOR",
+   "AQUA_JET",
+   "AERIAL_ACE",
+   "LIQUIDATION",
+   "RAZOR_SHELL"
+  ],
+  "defaultIVs": {
+   "cp500": [
+    6,
+    6,
+    15,
+    14
+   ],
+   "cp1500": [
+    17.5,
+    4,
+    15,
+    13
+   ],
+   "cp2500": [
+    29,
+    5,
+    13,
+    15
+   ]
+  },
+  "nicknames": [
+   "pod"
+  ],
+  "searchPriority": 6,
+  "buddyDistance": 1,
+  "thirdMoveCost": 10000,
+  "released": true,
+  "family": {
+   "id": "FAMILY_WIMPOD",
+   "parent": "wimpod_shadow"
+  },
+  "tags": [
+   "shadow"
+  ]
+ },
+ {
+  "dex": 769,
+  "speciesName": "Sandygast (Shadow)",
+  "speciesId": "sandygast_shadow",
+  "baseStats": {
+   "atk": 120,
+   "def": 118,
+   "hp": 146
+  },
+  "types": [
+   "ghost",
+   "ground"
+  ],
+  "fastMoves": [
+   "ASTONISH",
+   "MUD_SHOT",
+   "SAND_ATTACK"
+  ],
+  "chargedMoves": [
+   "SAND_TOMB",
+   "SHADOW_BALL",
+   "EARTH_POWER",
+   "SCORCHING_SANDS"
+  ],
+  "defaultIVs": {
+   "cp500": [
+    15.5,
+    5,
+    13,
+    14
+   ],
+   "cp1500": [
+    50,
+    15,
+    15,
+    15
+   ],
+   "cp2500": [
+    50,
+    15,
+    15,
+    15
+   ]
+  },
+  "buddyDistance": 3,
+  "thirdMoveCost": 50000,
+  "released": true,
+  "family": {
+   "id": "FAMILY_SANDYGAST",
+   "evolutions": [
+    "palossand_shadow"
+   ]
+  },
+  "tags": [
+   "shadow"
+  ]
+ },
+ {
+  "dex": 770,
+  "speciesName": "Palossand (Shadow)",
+  "speciesId": "palossand_shadow",
+  "baseStats": {
+   "atk": 178,
+   "def": 178,
+   "hp": 198
+  },
+  "types": [
+   "ghost",
+   "ground"
+  ],
+  "fastMoves": [
+   "ASTONISH",
+   "MUD_SHOT",
+   "SAND_ATTACK"
+  ],
+  "chargedMoves": [
+   "SAND_TOMB",
+   "SHADOW_BALL",
+   "EARTH_POWER",
+   "SCORCHING_SANDS",
+   "CHILLING_WATER"
+  ],
+  "defaultIVs": {
+   "cp500": [
+    8,
+    4,
+    10,
+    5
+   ],
+   "cp1500": [
+    23,
+    4,
+    14,
+    12
+   ],
+   "cp2500": [
+    47,
+    4,
+    13,
+    15
+   ],
+   "cp2500l40": [
+    40,
+    15,
+    15,
+    15
+   ]
+  },
+  "buddyDistance": 3,
+  "thirdMoveCost": 50000,
+  "released": true,
+  "family": {
+   "id": "FAMILY_SANDYGAST",
+   "parent": "sandygast_shadow"
+  },
+  "tags": [
+   "shadow"
+  ]
+ },
+ {
+  "dex": 609,
+  "speciesId": "chandelure_mega_ast",
+  "speciesName": "Chandelure (Mega) - Astonish",
+  "baseStats": {
+   "atk": 335,
+   "def": 227,
+   "hp": 155
+  },
+  "types": [
+   "ghost",
+   "fire"
+  ],
+  "fastMoves": [
+   "HEX",
+   "FIRE_SPIN",
+   "INCINERATE",
+   "ASTONISH"
+  ],
+  "chargedMoves": [
+   "ENERGY_BALL",
+   "SHADOW_BALL",
+   "OVERHEAT",
+   "FLAME_CHARGE",
+   "POLTERGEIST"
+  ],
+  "eliteMoves": [
+   "POLTERGEIST"
+  ],
+  "extraChargedMoves": [
+   "OMINOUS_WIND_PLUS"
+  ],
+  "defaultIVs": {
+   "cp500": [
+    4.5,
+    4,
+    9,
+    10
+   ],
+   "cp1500": [
+    12.5,
+    4,
+    7,
+    13
+   ],
+   "cp2500": [
+    20.5,
+    4,
+    13,
+    14
+   ]
+  },
+  "buddyDistance": 5,
+  "thirdMoveCost": 75000,
+  "released": true,
+  "family": {
+   "id": "FAMILY_LITWICK",
+   "parent": "lampent"
+  },
+  "level25CP": 2030,
+  "tags": [
+   "mega",
+   "supermega",
+   "duplicate",
+   "include1500",
+   "include2500"
+  ],
+  "aliasId": "chandelure_mega"
+ },
+ {
+  "dex": 609,
+  "speciesId": "chandelure_mega_hex",
+  "speciesName": "Chandelure (Mega) - Hex",
+  "baseStats": {
+   "atk": 335,
+   "def": 227,
+   "hp": 155
+  },
+  "types": [
+   "ghost",
+   "fire"
+  ],
+  "fastMoves": [
+   "HEX",
+   "FIRE_SPIN",
+   "INCINERATE",
+   "ASTONISH"
+  ],
+  "chargedMoves": [
+   "ENERGY_BALL",
+   "SHADOW_BALL",
+   "OVERHEAT",
+   "FLAME_CHARGE",
+   "POLTERGEIST"
+  ],
+  "eliteMoves": [
+   "POLTERGEIST"
+  ],
+  "extraChargedMoves": [
+   "OMINOUS_WIND_PLUS"
+  ],
+  "defaultIVs": {
+   "cp500": [
+    4.5,
+    4,
+    9,
+    10
+   ],
+   "cp1500": [
+    12.5,
+    4,
+    7,
+    13
+   ],
+   "cp2500": [
+    20.5,
+    4,
+    13,
+    14
+   ]
+  },
+  "buddyDistance": 5,
+  "thirdMoveCost": 75000,
+  "released": true,
+  "family": {
+   "id": "FAMILY_LITWICK",
+   "parent": "lampent"
+  },
+  "level25CP": 2030,
+  "tags": [
+   "mega",
+   "supermega",
+   "duplicate",
+   "include1500",
+   "include2500"
+  ],
+  "aliasId": "chandelure_mega"
+ }
 ]
