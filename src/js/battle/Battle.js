@@ -241,6 +241,10 @@ function Battle(){
 		for(var i = 0; i < pokemon.length; i++){
 			pokemon[i].reset();
 
+			if(mode == "simulate" && pokemon[i].formChange?.trigger == "battle_start"){
+				pokemon[i].changeForm(pokemon[i].formChange.alternativeFormId);
+			}
+
 			startingValues[i].hp = pokemon[i].hp;
 			startingValues[i].energy = pokemon[i].energy;
 		}
@@ -1696,6 +1700,17 @@ function Battle(){
 
 		if(defenderChangedForm){
 			//timelineDescriptions.push("Form Change");
+		}
+
+		// Minior returns to Core after taking damage below its HP threshold.
+		var hpFormChange = defender.formChange;
+		if(hpFormChange?.trigger == "hp" && defender.hp > 0 && defender.hp / defender.stats.hp < hpFormChange.amount){
+			defender.changeForm(hpFormChange.alternativeFormId);
+			timelineDescriptions.push("Form Change");
+
+			if(mode == "emulate"){
+				self.pushAnimation(defender.index, "formchange", defender.activeFormId);
+			}
 		}
 
 		let editable = ! move.hasTag("uneditable");
