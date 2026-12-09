@@ -109,6 +109,19 @@
 		]
 	},
 	{
+		"title": "Untapped",
+		"cup": "untapped",
+		"cp": 10000,
+		"meta": "untapped",
+		"showCup": true,
+		"showFormat": true,
+		"showMeta": true,
+		"rules": [
+			"Mega Evolutions are eligible.",
+			"Shadow Pokémon are eligible."
+		]
+	},
+	{
 		"title": "Haymaker",
 		"cup": "haymaker",
 		"cp": 10000,

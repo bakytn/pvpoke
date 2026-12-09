@@ -127,6 +127,21 @@ $formats = array (
   ),
   8 => 
   array (
+    'title' => 'Untapped',
+    'cup' => 'untapped',
+    'cp' => 10000,
+    'meta' => 'untapped',
+    'showCup' => true,
+    'showFormat' => true,
+    'showMeta' => true,
+    'rules' => 
+    array (
+      0 => 'Mega Evolutions are eligible.',
+      1 => 'Shadow Pokémon are eligible.',
+    ),
+  ),
+  9 => 
+  array (
     'title' => 'Haymaker',
     'cup' => 'haymaker',
     'cp' => 10000,
@@ -142,7 +157,7 @@ $formats = array (
       3 => 'Banned: Mega Chesnaught, Mega Delphox, Mega Heracross, Mega Latias, Mega Latios, Mega Metagross, Mega Mewtwo X, Mega Mewtwo Y, Latias, Latios, Lunala, Marshadow, Mewtwo, Necrozma Dawn Wings, Xerneas, and Zacian (Crowned Sword).',
     ),
   ),
-  9 => 
+  10 => 
   array (
     'title' => '2026 Untapped',
     'cup' => 'untapped_2026',
@@ -156,7 +171,7 @@ $formats = array (
       0 => 'No CP limit.',
     ),
   ),
-  10 => 
+  11 => 
   array (
     'title' => 'Ericcsonns Meta',
     'cup' => 'ericcsonns_meta',
@@ -172,7 +187,7 @@ $formats = array (
       2 => 'Airdrops: Regigigas, Latios, Heatran, Darkrai, Terrakion, Origin Forme Giratina, Therian Forme Thundurus, Volcanion, Rapid Strike and Single Strike Urshifu, Melmetal, Kyurem, Galarian Articuno, Incarnate Forme Landorus, Galarian Zapdos, Zapdos, Latias, Tapu Lele, Entei, Moltres, Raikou, Incarnate Forme Enamorus, Tapu Bulu, Zeraora, Therian Forme Enamorus, Altered Forme Giratina, Genesect, Mew, Celebi, Jirachi, Victini, Armored Mewtwo, and Galarian Moltres.',
     ),
   ),
-  11 => 
+  12 => 
   array (
     'title' => 'Little Cup',
     'cup' => 'little',
@@ -182,7 +197,7 @@ $formats = array (
     'showFormat' => false,
     'showMeta' => false,
   ),
-  12 => 
+  13 => 
   array (
     'title' => 'Catch Cup',
     'cup' => 'catch',
@@ -192,7 +207,7 @@ $formats = array (
     'showFormat' => false,
     'showMeta' => false,
   ),
-  13 => 
+  14 => 
   array (
     'title' => 'Custom',
     'cup' => 'custom',

@@ -1,0 +1,282 @@
+[
+    {
+        "speciesId": "giratina_origin",
+        "fastMove": "SHADOW_CLAW",
+        "chargedMoves": [
+            "SHADOW_BALL",
+            "DRAGON_PULSE"
+        ]
+    },
+    {
+        "speciesId": "staraptor_mega",
+        "fastMove": "GUST",
+        "chargedMoves": [
+            "CLOSE_COMBAT",
+            "BLAZE_KICK"
+        ]
+    },
+    {
+        "speciesId": "goodra",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "AQUA_TAIL",
+            "THUNDER_PUNCH"
+        ]
+    },
+    {
+        "speciesId": "hydreigon_shadow",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "BRUTAL_SWING",
+            "FLY"
+        ]
+    },
+    {
+        "speciesId": "annihilape",
+        "fastMove": "LOW_KICK",
+        "chargedMoves": [
+            "CLOSE_COMBAT",
+            "RAGE_FIST"
+        ]
+    },
+    {
+        "speciesId": "salamence_shadow",
+        "fastMove": "DRAGON_TAIL",
+        "chargedMoves": [
+            "FLY",
+            "BRUTAL_SWING"
+        ]
+    },
+    {
+        "speciesId": "raikou",
+        "fastMove": "VOLT_SWITCH",
+        "chargedMoves": [
+            "WILD_CHARGE",
+            "AURA_SPHERE"
+        ]
+    },
+    {
+        "speciesId": "starmie_mega",
+        "fastMove": "PSYWAVE",
+        "chargedMoves": [
+            "TRIPLE_AXEL",
+            "AQUA_JET"
+        ]
+    },
+    {
+        "speciesId": "houndoom_mega",
+        "fastMove": "INCINERATE",
+        "chargedMoves": [
+            "TRAILBLAZE",
+            "FLAMETHROWER"
+        ]
+    },
+    {
+        "speciesId": "skarmory_mega",
+        "fastMove": "AIR_SLASH",
+        "chargedMoves": [
+            "DRILL_RUN",
+            "BRAVE_BIRD"
+        ]
+    },
+    {
+        "speciesId": "zapdos_shadow",
+        "fastMove": "THUNDER_SHOCK",
+        "chargedMoves": [
+            "DRILL_PECK",
+            "HEAT_WAVE"
+        ]
+    },
+    {
+        "speciesId": "primarina",
+        "fastMove": "WATERFALL",
+        "chargedMoves": [
+            "HYDRO_CANNON",
+            "MOONBLAST"
+        ]
+    },
+    {
+        "speciesId": "mewtwo_armored",
+        "fastMove": "CONFUSION",
+        "chargedMoves": [
+            "ROCK_SLIDE",
+            "DYNAMIC_PUNCH"
+        ]
+    },
+    {
+        "speciesId": "malamar_mega",
+        "fastMove": "PSYWAVE",
+        "chargedMoves": [
+            "FOUL_PLAY",
+            "SUPER_POWER"
+        ]
+    },
+    {
+        "speciesId": "togekiss",
+        "fastMove": "PECK",
+        "chargedMoves": [
+            "AURA_SPHERE",
+            "PSYSHOCK"
+        ]
+    },
+    {
+        "speciesId": "alakazam_mega",
+        "fastMove": "PSYCHO_CUT",
+        "chargedMoves": [
+            "FIRE_PUNCH",
+            "SHADOW_BALL"
+        ]
+    },
+    {
+        "speciesId": "rillaboom",
+        "fastMove": "SCRATCH",
+        "chargedMoves": [
+            "DRUM_BEATING",
+            "EARTH_POWER"
+        ]
+    },
+    {
+        "speciesId": "kommo_o",
+        "fastMove": "DRAGON_TAIL",
+        "chargedMoves": [
+            "CLANGING_SCALES",
+            "CLOSE_COMBAT"
+        ]
+    },
+    {
+        "speciesId": "urshifu_single_strike",
+        "fastMove": "SUCKER_PUNCH",
+        "chargedMoves": [
+            "CLOSE_COMBAT",
+            "BRICK_BREAK"
+        ]
+    },
+    {
+        "speciesId": "jirachi",
+        "fastMove": "CONFUSION",
+        "chargedMoves": [
+            "DOOM_DESIRE",
+            "AURA_SPHERE"
+        ]
+    },
+    {
+        "speciesId": "moltres_galarian",
+        "fastMove": "SUCKER_PUNCH",
+        "chargedMoves": [
+            "BRAVE_BIRD",
+            "FLY"
+        ]
+    },
+    {
+        "speciesId": "volcanion",
+        "fastMove": "INCINERATE",
+        "chargedMoves": [
+            "SCALD",
+            "EARTH_POWER"
+        ]
+    },
+    {
+        "speciesId": "heatran",
+        "fastMove": "FIRE_SPIN",
+        "chargedMoves": [
+            "MAGMA_STORM",
+            "EARTH_POWER"
+        ]
+    },
+    {
+        "speciesId": "raichu_mega_x",
+        "fastMove": "VOLT_SWITCH",
+        "chargedMoves": [
+            "BRICK_BREAK",
+            "VOLT_TACKLE"
+        ]
+    },
+    {
+        "speciesId": "rayquaza",
+        "fastMove": "DRAGON_TAIL",
+        "chargedMoves": [
+            "DRAGON_ASCENT",
+            "OUTRAGE"
+        ]
+    },
+    {
+        "speciesId": "snorlax",
+        "fastMove": "PSYWAVE",
+        "chargedMoves": [
+            "SUPER_POWER",
+            "BODY_SLAM"
+        ]
+    },
+    {
+        "speciesId": "altaria_mega",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "MOONBLAST",
+            "DRAGON_PULSE"
+        ]
+    },
+    {
+        "speciesId": "kangaskhan_mega",
+        "fastMove": "LOW_KICK",
+        "chargedMoves": [
+            "BRICK_BREAK",
+            "CRUNCH"
+        ]
+    },
+    {
+        "speciesId": "gholdengo",
+        "fastMove": "HEX",
+        "chargedMoves": [
+            "SHADOW_BALL",
+            "POWER_GEM"
+        ]
+    },
+    {
+        "speciesId": "landorus_incarnate",
+        "fastMove": "MUD_SHOT",
+        "chargedMoves": [
+            "EARTH_POWER",
+            "ROCK_SLIDE"
+        ]
+    },
+    {
+        "speciesId": "zapdos_galarian",
+        "fastMove": "LOW_KICK",
+        "chargedMoves": [
+            "CLOSE_COMBAT",
+            "BRAVE_BIRD"
+        ]
+    },
+    {
+        "speciesId": "sceptile_mega",
+        "fastMove": "FURY_CUTTER",
+        "chargedMoves": [
+            "LEAF_BLADE",
+            "DRAGON_CLAW"
+        ]
+    },
+    {
+        "speciesId": "golisopod_shadow",
+        "fastMove": "FURY_CUTTER",
+        "chargedMoves": [
+            "AQUA_JET",
+            "X_SCISSOR"
+        ]
+    },
+    {
+        "speciesId": "tapu_lele",
+        "fastMove": "CONFUSION",
+        "chargedMoves": [
+            "PSYSHOCK",
+            "NATURES_MADNESS"
+        ]
+    },
+    {
+        "speciesId": "kingambit",
+        "fastMove": "LOW_KICK",
+        "chargedMoves": [
+            "KOWTOW_CLEAVE",
+            "IRON_HEAD"
+        ]
+    }
+]
