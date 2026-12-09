@@ -75,58 +75,6 @@ $formats = array (
   ),
   5 => 
   array (
-    'title' => 'BF Spectral',
-    'cup' => 'bf_spectral',
-    'cp' => 1500,
-    'meta' => 'great',
-    'showCup' => true,
-    'showFormat' => true,
-    'showMeta' => true,
-    'rules' => 
-    array (
-      0 => 'Max CP per Pokémon: 1,500.',
-      1 => 'Only Bug, Ghost, Ice, Poison, and Psychic types are eligible. Dark, Normal, Rock, and Steel types are not eligible.',
-      2 => 'Mega Evolutions are not eligible.',
-      3 => 'Shadow Pokémon are not eligible.',
-      4 => 'Legendary Pokémon, Mythical Pokémon, and Ultra Beasts are not eligible.',
-      5 => 'Banned: Annihilape, Araquanid, Armarouge, Clodsire, Galarian Corsola, Dusclops, Dusknoir, Frillish, Golett, Golurk, Jellicent, Lapras, Alolan Marowak, Mimikyu, Sealeo, Spidops, Toxapex, Toxtricity, Hisuian Typhlosion, Walrein.',
-    ),
-  ),
-  6 => 
-  array (
-    'title' => 'BF UL',
-    'cup' => 'bf_ul',
-    'cp' => 2500,
-    'meta' => 'great',
-    'showCup' => true,
-    'showFormat' => true,
-    'showMeta' => true,
-    'rules' => 
-    array (
-      0 => 'Max CP per Pokémon: 2,500.',
-      1 => 'Only Bug, Dark, Fairy, Ghost, and Poison types are eligible, plus: Charizard, Mega Charizard X, Mega Charizard Y, Sandslash, Ninetales, Rapidash, Seaking, Typhlosion, Blaziken, Mega Blaziken, Camerupt, Samurott, Reshiram, Delphox, Talonflame, Turtonator, Greedent, Ursaluna.',
-      2 => 'Mega Evolutions are eligible (Mega Camerupt is not at 2,500 CP). Mega Delphox is not eligible.',
-      3 => 'Shadow Pokémon are eligible.',
-      4 => 'Banned: Nidoqueen, Tentacruel, Forretress, Mega Mawile, Crustle, Mega Greninja, Mimikyu, Guzzlord, Tinkaton, Kingambit.',
-    ),
-  ),
-  7 => 
-  array (
-    'title' => 'BF ML',
-    'cup' => 'bf_ml',
-    'cp' => 10000,
-    'meta' => 'bf_ml',
-    'showCup' => true,
-    'showFormat' => true,
-    'showMeta' => true,
-    'rules' => 
-    array (
-      0 => 'Mega Evolutions are eligible.',
-      1 => 'Shadow Pokémon are eligible.',
-    ),
-  ),
-  8 => 
-  array (
     'title' => 'Untapped',
     'cup' => 'untapped',
     'cp' => 10000,
@@ -140,54 +88,7 @@ $formats = array (
       1 => 'Shadow Pokémon are eligible.',
     ),
   ),
-  9 => 
-  array (
-    'title' => 'Haymaker',
-    'cup' => 'haymaker',
-    'cp' => 10000,
-    'meta' => 'haymaker',
-    'showCup' => true,
-    'showFormat' => true,
-    'showMeta' => true,
-    'rules' => 
-    array (
-      0 => 'No CP limit.',
-      1 => 'Only Bug, Fairy, Fighting, Ice, Normal, Psychic, and Steel types are eligible; Articuno, Goodra, and Gyarados are airdrops.',
-      2 => 'All Flying types are banned except the airdrops.',
-      3 => 'Banned: Mega Chesnaught, Mega Delphox, Mega Heracross, Mega Latias, Mega Latios, Mega Metagross, Mega Mewtwo X, Mega Mewtwo Y, Latias, Latios, Lunala, Marshadow, Mewtwo, Necrozma Dawn Wings, Xerneas, and Zacian (Crowned Sword).',
-    ),
-  ),
-  10 => 
-  array (
-    'title' => '2026 Untapped',
-    'cup' => 'untapped_2026',
-    'cp' => 10000,
-    'meta' => 'untapped_2026',
-    'showCup' => true,
-    'showFormat' => true,
-    'showMeta' => true,
-    'rules' => 
-    array (
-      0 => 'No CP limit.',
-    ),
-  ),
-  11 => 
-  array (
-    'title' => 'Ericcsonns Meta',
-    'cup' => 'ericcsonns_meta',
-    'cp' => 10000,
-    'meta' => 'ericcsonns_meta',
-    'showCup' => true,
-    'showFormat' => true,
-    'showMeta' => true,
-    'rules' => 
-    array (
-      0 => 'No CP limit.',
-      1 => 'Banned: Necrozma Dusk Mane, Necrozma Dawn Wings, Mega Gyarados, Mega Garchomp, Mega Metagross, Mega Dragonite, Mega Tyranitar, Mega Salamence, Mega Greninja, Mega Chesnaught, Mega Delphox, Mega Swampert, Mega Heracross, and Mega Charizard Y.',
-      2 => 'Airdrops: Regigigas, Latios, Heatran, Darkrai, Terrakion, Origin Forme Giratina, Therian Forme Thundurus, Volcanion, Rapid Strike and Single Strike Urshifu, Melmetal, Kyurem, Galarian Articuno, Incarnate Forme Landorus, Galarian Zapdos, Zapdos, Latias, Tapu Lele, Entei, Moltres, Raikou, Incarnate Forme Enamorus, Tapu Bulu, Zeraora, Therian Forme Enamorus, Altered Forme Giratina, Genesect, Mew, Celebi, Jirachi, Victini, Armored Mewtwo, and Galarian Moltres.',
-    ),
-  ),
-  12 => 
+  6 => 
   array (
     'title' => 'Little Cup',
     'cup' => 'little',
@@ -197,7 +98,7 @@ $formats = array (
     'showFormat' => false,
     'showMeta' => false,
   ),
-  13 => 
+  7 => 
   array (
     'title' => 'Catch Cup',
     'cup' => 'catch',
@@ -207,7 +108,7 @@ $formats = array (
     'showFormat' => false,
     'showMeta' => false,
   ),
-  14 => 
+  8 => 
   array (
     'title' => 'Custom',
     'cup' => 'custom',
