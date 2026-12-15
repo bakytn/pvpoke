@@ -75,6 +75,21 @@ $formats = array (
   ),
   5 => 
   array (
+    'title' => 'PGR NOBANS',
+    'cup' => 'pgr_nobans',
+    'cp' => 10000,
+    'meta' => 'pgr_nobans',
+    'showCup' => true,
+    'showFormat' => true,
+    'showMeta' => true,
+    'rules' => 
+    array (
+      0 => 'Mega Evolutions are eligible, except those on the ban list.',
+      1 => 'Shadow Pokémon are eligible.',
+    ),
+  ),
+  6 => 
+  array (
     'title' => 'Untapped',
     'cup' => 'untapped',
     'cp' => 10000,
@@ -88,7 +103,7 @@ $formats = array (
       1 => 'Shadow Pokémon are eligible.',
     ),
   ),
-  6 => 
+  7 => 
   array (
     'title' => 'Little Cup',
     'cup' => 'little',
@@ -98,7 +113,7 @@ $formats = array (
     'showFormat' => false,
     'showMeta' => false,
   ),
-  7 => 
+  8 => 
   array (
     'title' => 'Catch Cup',
     'cup' => 'catch',
@@ -108,7 +123,7 @@ $formats = array (
     'showFormat' => false,
     'showMeta' => false,
   ),
-  8 => 
+  9 => 
   array (
     'title' => 'Custom',
     'cup' => 'custom',
