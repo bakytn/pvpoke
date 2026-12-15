@@ -1,0 +1,282 @@
+[
+    {
+        "speciesId": "kyogre_primal",
+        "fastMove": "WATERFALL",
+        "chargedMoves": [
+            "AVALANCHE",
+            "SURF"
+        ]
+    },
+    {
+        "speciesId": "garchomp_mega",
+        "fastMove": "DRAGON_TAIL",
+        "chargedMoves": [
+            "TWISTER",
+            "EARTH_POWER"
+        ]
+    },
+    {
+        "speciesId": "latias_mega",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "AURA_SPHERE",
+            "MIST_BALL"
+        ]
+    },
+    {
+        "speciesId": "mewtwo_mega_x",
+        "fastMove": "PSYCHO_CUT",
+        "chargedMoves": [
+            "PSYSTRIKE",
+            "SHADOW_BALL"
+        ]
+    },
+    {
+        "speciesId": "dragonite_mega",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "SUPER_POWER",
+            "HURRICANE"
+        ]
+    },
+    {
+        "speciesId": "metagross_mega",
+        "fastMove": "SHADOW_CLAW",
+        "chargedMoves": [
+            "METEOR_MASH",
+            "EARTHQUAKE"
+        ]
+    },
+    {
+        "speciesId": "salamence_mega",
+        "fastMove": "DRAGON_TAIL",
+        "chargedMoves": [
+            "BRUTAL_SWING",
+            "FLY"
+        ]
+    },
+    {
+        "speciesId": "groudon_primal",
+        "fastMove": "MUD_SHOT",
+        "chargedMoves": [
+            "PRECIPICE_BLADES",
+            "FIRE_PUNCH"
+        ]
+    },
+    {
+        "speciesId": "mewtwo_mega_y",
+        "fastMove": "PSYCHO_CUT",
+        "chargedMoves": [
+            "PSYSTRIKE",
+            "SHADOW_BALL"
+        ]
+    },
+    {
+        "speciesId": "gyarados_mega",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "AQUA_TAIL",
+            "CRUNCH"
+        ]
+    },
+    {
+        "speciesId": "rayquaza_mega",
+        "fastMove": "DRAGON_TAIL",
+        "chargedMoves": [
+            "DRAGON_ASCENT",
+            "OUTRAGE"
+        ]
+    },
+    {
+        "speciesId": "latios_mega",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "AURA_SPHERE",
+            "LUSTER_PURGE"
+        ]
+    },
+    {
+        "speciesId": "palkia_origin",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "AQUA_TAIL",
+            "SPACIAL_REND"
+        ]
+    },
+    {
+        "speciesId": "tyranitar_mega",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "BRUTAL_SWING",
+            "STONE_EDGE"
+        ]
+    },
+    {
+        "speciesId": "delphox_mega",
+        "fastMove": "SCRATCH",
+        "chargedMoves": [
+            "PSYSHOCK",
+            "BLAST_BURN"
+        ]
+    },
+    {
+        "speciesId": "gardevoir_mega",
+        "fastMove": "CONFUSION",
+        "chargedMoves": [
+            "SYNCHRONOISE",
+            "TRIPLE_AXEL"
+        ]
+    },
+    {
+        "speciesId": "swampert_mega",
+        "fastMove": "MUD_SHOT",
+        "chargedMoves": [
+            "HYDRO_CANNON",
+            "SLUDGE"
+        ]
+    },
+    {
+        "speciesId": "palkia",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "AQUA_TAIL",
+            "DRACO_METEOR"
+        ]
+    },
+    {
+        "speciesId": "gallade_mega",
+        "fastMove": "LOW_KICK",
+        "chargedMoves": [
+            "SYNCHRONOISE",
+            "SACRED_SWORD"
+        ]
+    },
+    {
+        "speciesId": "aggron_mega",
+        "fastMove": "DRAGON_TAIL",
+        "chargedMoves": [
+            "BRICK_BREAK",
+            "METEOR_BEAM"
+        ]
+    },
+    {
+        "speciesId": "lugia",
+        "fastMove": "DRAGON_TAIL",
+        "chargedMoves": [
+            "FLY",
+            "EARTH_POWER"
+        ]
+    },
+    {
+        "speciesId": "heracross_mega",
+        "fastMove": "FURY_CUTTER",
+        "chargedMoves": [
+            "CLOSE_COMBAT",
+            "UPPER_HAND"
+        ]
+    },
+    {
+        "speciesId": "staraptor_mega",
+        "fastMove": "GUST",
+        "chargedMoves": [
+            "CLOSE_COMBAT",
+            "BLAZE_KICK"
+        ]
+    },
+    {
+        "speciesId": "garchomp",
+        "fastMove": "DRAGON_TAIL",
+        "chargedMoves": [
+            "TWISTER",
+            "EARTH_POWER"
+        ]
+    },
+    {
+        "speciesId": "aerodactyl_mega",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "ROCK_SLIDE",
+            "BRUTAL_SWING"
+        ]
+    },
+    {
+        "speciesId": "dialga_origin",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "ROAR_OF_TIME",
+            "IRON_HEAD"
+        ]
+    },
+    {
+        "speciesId": "kyurem_white",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "ICE_BURN",
+            "FUSION_FLARE"
+        ]
+    },
+    {
+        "speciesId": "giratina_altered",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "DRAGON_CLAW",
+            "SHADOW_SNEAK"
+        ]
+    },
+    {
+        "speciesId": "gengar_mega",
+        "fastMove": "SHADOW_CLAW",
+        "chargedMoves": [
+            "SHADOW_PUNCH",
+            "DARK_PULSE"
+        ]
+    },
+    {
+        "speciesId": "zacian_crowned_sword",
+        "fastMove": "METAL_CLAW",
+        "chargedMoves": [
+            "CLOSE_COMBAT",
+            "BEHEMOTH_BLADE"
+        ]
+    },
+    {
+        "speciesId": "latios",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "AURA_SPHERE",
+            "LUSTER_PURGE"
+        ]
+    },
+    {
+        "speciesId": "hydreigon_shadow",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "BRUTAL_SWING",
+            "FLY"
+        ]
+    },
+    {
+        "speciesId": "charizard_mega_y",
+        "fastMove": "EMBER",
+        "chargedMoves": [
+            "BLAST_BURN",
+            "AIR_CUTTER"
+        ]
+    },
+    {
+        "speciesId": "charizard_mega_x",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "BLAST_BURN",
+            "DRAGON_CLAW"
+        ]
+    },
+    {
+        "speciesId": "latias",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "AURA_SPHERE",
+            "MIST_BALL"
+        ]
+    }
+]

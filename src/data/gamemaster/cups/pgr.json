@@ -1,0 +1,24 @@
+{
+    "name": "pgr",
+    "title": "PGR",
+    "include": [],
+    "exclude": [
+        {
+            "filterType": "id",
+            "name": "Species",
+            "values": [
+                "zygarde_complete", "eternatus", "reshiram", "kyogre", "clefable_mega",
+                "zekrom", "chandelure_mega", "florges", "blastoise_mega", "houndoom_mega",
+                "necrozma_dawn_wings", "slowbro_mega", "xerneas", "lunala", "yveltal",
+                "ursaluna", "keldeo_ordinary", "keldeo_resolute", "mew", "gyarados",
+                "metagross", "marshadow", "landorus_therian"
+            ]
+        }
+    ],
+    "overrides": [],
+    "league": 10000,
+    "useDefaultMovesets": 1,
+    "levelCap": 50,
+    "excludeLowPokemon": 1,
+    "custom": true
+}

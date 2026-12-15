@@ -63,6 +63,19 @@
 		]
 	},
 	{
+		"title": "PGR",
+		"cup": "pgr",
+		"cp": 10000,
+		"meta": "pgr",
+		"showCup": true,
+		"showFormat": true,
+		"showMeta": true,
+		"rules": [
+			"Mega Evolutions are eligible, except those on the ban list.",
+			"Shadow Pokémon are eligible, except those on the ban list."
+		]
+	},
+	{
 		"title": "PGR NOBANS",
 		"cup": "pgr_nobans",
 		"cp": 10000,
