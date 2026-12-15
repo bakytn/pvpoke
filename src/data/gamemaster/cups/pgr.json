@@ -11,7 +11,15 @@
                 "zekrom", "chandelure_mega", "florges", "blastoise_mega", "houndoom_mega",
                 "necrozma_dawn_wings", "slowbro_mega", "xerneas", "lunala", "yveltal",
                 "ursaluna", "keldeo_ordinary", "keldeo_resolute", "mew", "gyarados",
-                "metagross", "marshadow", "landorus_therian"
+                "metagross", "marshadow", "landorus_therian",
+                "aggron_mega", "charizard_mega_y", "chesnaught_mega", "dragonite_mega",
+                "delphox_mega", "garchomp_mega", "gallade_mega", "gardevoir_mega",
+                "gengar_mega", "greninja_mega", "gyarados_mega", "heracross_mega",
+                "latias_mega", "latios_mega", "metagross_mega", "mewtwo_mega_x",
+                "mewtwo_mega_y", "rayquaza_mega", "salamence_mega", "scizor_mega",
+                "swampert_mega", "tyranitar_mega", "groudon_primal", "kyogre_primal",
+                "dialga_origin", "palkia_origin", "kyurem_white", "kyurem_black",
+                "zacian_crowned_sword", "zamazenta_crowned_shield"
             ]
         }
     ],
