@@ -1,0 +1,27 @@
+{
+    "name": "pgr_nobans",
+    "title": "PGR NOBANS",
+    "include": [],
+    "exclude": [
+        {
+            "filterType": "id",
+            "name": "Species",
+            "values": [
+                "aggron_mega", "charizard_mega_y", "chesnaught_mega", "dragonite_mega",
+                "delphox_mega", "garchomp_mega", "gallade_mega", "gardevoir_mega",
+                "gengar_mega", "greninja_mega", "gyarados_mega", "heracross_mega",
+                "latias_mega", "latios_mega", "metagross_mega", "mewtwo_mega_x",
+                "mewtwo_mega_y", "rayquaza_mega", "salamence_mega", "scizor_mega",
+                "swampert_mega", "tyranitar_mega", "groudon_primal", "kyogre_primal",
+                "dialga_origin", "palkia_origin", "kyurem_white", "kyurem_black",
+                "zacian_crowned_sword", "zamazenta_crowned_shield"
+            ]
+        }
+    ],
+    "overrides": [],
+    "league": 10000,
+    "useDefaultMovesets": 1,
+    "levelCap": 50,
+    "excludeLowPokemon": 1,
+    "custom": true
+}
