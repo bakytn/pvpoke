@@ -1,0 +1,29 @@
+{
+    "name": "pgr_ul",
+    "title": "PGR UL",
+    "include": [],
+    "exclude": [
+        {
+            "filterType": "id",
+            "name": "Species",
+            "values": [
+                "mandibuzz", "skeledirge", "ampharos", "weezing_galarian", "virizion",
+                "corviknight", "moltres_galarian", "cramorant", "seismitoad", "empoleon",
+                "zygarde_complete", "feraligatr", "garganacl", "annihilape", "ninetales_alolan",
+                "dusknoir", "jellicent", "guzzlord", "giratina_altered", "bellibolt",
+                "tinkaton", "clefable", "melmetal", "mimikyu", "florges", "starmie",
+                "umbreon", "rillaboom", "steelix", "greninja", "lapras", "dondozo",
+                "aromatisse", "talonflame", "swampert", "malamar_mega", "typhlosion",
+                "blastoise", "starmie_mega", "stunfisk_galarian", "muk_alolan", "cresselia",
+                "registeel", "snorlax", "malamar", "audino_mega", "forretress", "kyurem",
+                "seaking", "turtonator", "oinkologne", "oinkologne_female", "hydreigon"
+            ]
+        }
+    ],
+    "overrides": [],
+    "league": 2500,
+    "useDefaultMovesets": 1,
+    "levelCap": 50,
+    "excludeLowPokemon": 1,
+    "custom": true
+}

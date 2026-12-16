@@ -63,6 +63,19 @@
 		]
 	},
 	{
+		"title": "PGR UL",
+		"cup": "pgr_ul",
+		"cp": 2500,
+		"meta": "pgr_ul",
+		"showCup": true,
+		"showFormat": true,
+		"showMeta": true,
+		"rules": [
+			"Max CP per Pokémon: 2,500.",
+			"Mega Evolutions and Shadow Pokémon are eligible, except those on the ban list."
+		]
+	},
+	{
 		"title": "PGR",
 		"cup": "pgr",
 		"cp": 10000,
