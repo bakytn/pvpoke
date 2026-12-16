@@ -1,0 +1,282 @@
+[
+    {
+        "speciesId": "doublade",
+        "fastMove": "SHADOW_CLAW",
+        "chargedMoves": [
+            "SACRED_SWORD",
+            "IRON_HEAD"
+        ]
+    },
+    {
+        "speciesId": "regidrago",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "DRAGON_ENERGY",
+            "VICE_GRIP"
+        ]
+    },
+    {
+        "speciesId": "mewtwo_armored",
+        "fastMove": "CONFUSION",
+        "chargedMoves": [
+            "ROCK_SLIDE",
+            "DYNAMIC_PUNCH"
+        ]
+    },
+    {
+        "speciesId": "kingdra_shadow",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "SURF",
+            "SWIFT"
+        ]
+    },
+    {
+        "speciesId": "deoxys_defense",
+        "fastMove": "LOW_KICK",
+        "chargedMoves": [
+            "PSYCHO_BOOST",
+            "ROCK_SLIDE"
+        ]
+    },
+    {
+        "speciesId": "crustle",
+        "fastMove": "FURY_CUTTER",
+        "chargedMoves": [
+            "ROCK_SLIDE",
+            "ROCK_WRECKER"
+        ]
+    },
+    {
+        "speciesId": "sylveon",
+        "fastMove": "FAIRY_WIND",
+        "chargedMoves": [
+            "MOONBLAST",
+            "PSYSHOCK"
+        ]
+    },
+    {
+        "speciesId": "grumpig",
+        "fastMove": "PSYWAVE",
+        "chargedMoves": [
+            "DYNAMIC_PUNCH",
+            "MIRROR_COAT"
+        ]
+    },
+    {
+        "speciesId": "runerigus",
+        "fastMove": "SHADOW_CLAW",
+        "chargedMoves": [
+            "BRUTAL_SWING",
+            "SAND_TOMB"
+        ]
+    },
+    {
+        "speciesId": "oranguru",
+        "fastMove": "CONFUSION",
+        "chargedMoves": [
+            "BRUTAL_SWING",
+            "TRAILBLAZE"
+        ]
+    },
+    {
+        "speciesId": "dragalge",
+        "fastMove": "DRAGON_TAIL",
+        "chargedMoves": [
+            "AQUA_TAIL",
+            "OUTRAGE"
+        ]
+    },
+    {
+        "speciesId": "tentacruel",
+        "fastMove": "ACID",
+        "chargedMoves": [
+            "SCALD",
+            "PAYBACK"
+        ]
+    },
+    {
+        "speciesId": "golisopod_shadow",
+        "fastMove": "FURY_CUTTER",
+        "chargedMoves": [
+            "AQUA_JET",
+            "X_SCISSOR"
+        ]
+    },
+    {
+        "speciesId": "articuno",
+        "fastMove": "POWDER_SNOW",
+        "chargedMoves": [
+            "TRIPLE_AXEL",
+            "HURRICANE"
+        ]
+    },
+    {
+        "speciesId": "coalossal",
+        "fastMove": "FIRE_SPIN",
+        "chargedMoves": [
+            "ROCK_SLIDE",
+            "FLAME_CHARGE"
+        ]
+    },
+    {
+        "speciesId": "goodra",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "AQUA_TAIL",
+            "THUNDER_PUNCH"
+        ]
+    },
+    {
+        "speciesId": "milotic",
+        "fastMove": "DRAGON_TAIL",
+        "chargedMoves": [
+            "AQUA_TAIL",
+            "WRAP"
+        ]
+    },
+    {
+        "speciesId": "primarina",
+        "fastMove": "WATERFALL",
+        "chargedMoves": [
+            "HYDRO_CANNON",
+            "MOONBLAST"
+        ]
+    },
+    {
+        "speciesId": "mawile_mega",
+        "fastMove": "FAIRY_WIND",
+        "chargedMoves": [
+            "VICE_GRIP",
+            "IRON_HEAD"
+        ]
+    },
+    {
+        "speciesId": "orthworm",
+        "fastMove": "MUD_SLAP",
+        "chargedMoves": [
+            "ROCK_TOMB",
+            "IRON_HEAD"
+        ]
+    },
+    {
+        "speciesId": "gliscor",
+        "fastMove": "WING_ATTACK",
+        "chargedMoves": [
+            "ACROBATICS",
+            "SAND_TOMB"
+        ]
+    },
+    {
+        "speciesId": "altaria_mega",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "MOONBLAST",
+            "DRAGON_PULSE"
+        ]
+    },
+    {
+        "speciesId": "cofagrigus",
+        "fastMove": "SHADOW_CLAW",
+        "chargedMoves": [
+            "SHADOW_BALL",
+            "DARK_PULSE"
+        ]
+    },
+    {
+        "speciesId": "drapion",
+        "fastMove": "POISON_STING",
+        "chargedMoves": [
+            "AQUA_TAIL",
+            "CRUNCH"
+        ]
+    },
+    {
+        "speciesId": "latias",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "AURA_SPHERE",
+            "MIST_BALL"
+        ]
+    },
+    {
+        "speciesId": "togekiss",
+        "fastMove": "PECK",
+        "chargedMoves": [
+            "AURA_SPHERE",
+            "PSYSHOCK"
+        ]
+    },
+    {
+        "speciesId": "gyarados",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "AQUA_TAIL",
+            "TWISTER"
+        ]
+    },
+    {
+        "speciesId": "jirachi",
+        "fastMove": "CONFUSION",
+        "chargedMoves": [
+            "DOOM_DESIRE",
+            "AURA_SPHERE"
+        ]
+    },
+    {
+        "speciesId": "solrock",
+        "fastMove": "PSYWAVE",
+        "chargedMoves": [
+            "ROCK_SLIDE",
+            "WEATHER_BALL_FIRE"
+        ]
+    },
+    {
+        "speciesId": "bronzong",
+        "fastMove": "CONFUSION",
+        "chargedMoves": [
+            "PSYSHOCK",
+            "WEATHER_BALL_WATER"
+        ]
+    },
+    {
+        "speciesId": "samurott",
+        "fastMove": "FURY_CUTTER",
+        "chargedMoves": [
+            "HYDRO_CANNON",
+            "MEGAHORN"
+        ]
+    },
+    {
+        "speciesId": "walrein",
+        "fastMove": "POWDER_SNOW",
+        "chargedMoves": [
+            "ICICLE_SPEAR",
+            "WATER_PULSE"
+        ]
+    },
+    {
+        "speciesId": "kommo_o",
+        "fastMove": "DRAGON_TAIL",
+        "chargedMoves": [
+            "CLANGING_SCALES",
+            "CLOSE_COMBAT"
+        ]
+    },
+    {
+        "speciesId": "slowbro_mega",
+        "fastMove": "CONFUSION",
+        "chargedMoves": [
+            "ICE_BEAM",
+            "DRAIN_PUNCH"
+        ]
+    },
+    {
+        "speciesId": "bombirdier",
+        "fastMove": "SUCKER_PUNCH",
+        "chargedMoves": [
+            "FLY",
+            "DRILL_RUN"
+        ]
+    }
+]
