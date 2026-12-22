@@ -1,10 +1,18 @@
 [
     {
+        "speciesId": "giratina_altered",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "DRAGON_CLAW",
+            "SHADOW_SNEAK"
+        ]
+    },
+    {
         "speciesId": "slowbro_mega",
         "fastMove": "CONFUSION",
         "chargedMoves": [
-            "SURF",
-            "SCALD"
+            "ICE_BEAM",
+            "DRAIN_PUNCH"
         ]
     },
     {
@@ -13,14 +21,6 @@
         "chargedMoves": [
             "CLOSE_COMBAT",
             "BLAZE_KICK"
-        ]
-    },
-    {
-        "speciesId": "giratina_altered",
-        "fastMove": "SHADOW_CLAW",
-        "chargedMoves": [
-            "DRAGON_CLAW",
-            "SHADOW_SNEAK"
         ]
     },
     {
@@ -40,14 +40,6 @@
         ]
     },
     {
-        "speciesId": "latios",
-        "fastMove": "DRAGON_BREATH",
-        "chargedMoves": [
-            "AURA_SPHERE",
-            "LUSTER_PURGE"
-        ]
-    },
-    {
         "speciesId": "latias",
         "fastMove": "DRAGON_BREATH",
         "chargedMoves": [
@@ -56,11 +48,27 @@
         ]
     },
     {
-        "speciesId": "goodra",
+        "speciesId": "latios",
         "fastMove": "DRAGON_BREATH",
         "chargedMoves": [
-            "AQUA_TAIL",
-            "THUNDER_PUNCH"
+            "AURA_SPHERE",
+            "LUSTER_PURGE"
+        ]
+    },
+    {
+        "speciesId": "hydreigon_shadow",
+        "fastMove": "DRAGON_BREATH",
+        "chargedMoves": [
+            "BRUTAL_SWING",
+            "FLY"
+        ]
+    },
+    {
+        "speciesId": "starmie_mega",
+        "fastMove": "PSYWAVE",
+        "chargedMoves": [
+            "TRIPLE_AXEL",
+            "POWER_GEM"
         ]
     },
     {
@@ -72,19 +80,11 @@
         ]
     },
     {
-        "speciesId": "starmie_mega",
-        "fastMove": "PSYWAVE",
-        "chargedMoves": [
-            "TRIPLE_AXEL",
-            "AQUA_JET"
-        ]
-    },
-    {
-        "speciesId": "gyarados_shadow",
+        "speciesId": "goodra",
         "fastMove": "DRAGON_BREATH",
         "chargedMoves": [
             "AQUA_TAIL",
-            "TWISTER"
+            "THUNDER_PUNCH"
         ]
     },
     {
@@ -104,19 +104,19 @@
         ]
     },
     {
-        "speciesId": "raikou",
-        "fastMove": "VOLT_SWITCH",
-        "chargedMoves": [
-            "WILD_CHARGE",
-            "AURA_SPHERE"
-        ]
-    },
-    {
         "speciesId": "skarmory_mega",
         "fastMove": "AIR_SLASH",
         "chargedMoves": [
             "DRILL_RUN",
             "BRAVE_BIRD"
+        ]
+    },
+    {
+        "speciesId": "raikou",
+        "fastMove": "VOLT_SWITCH",
+        "chargedMoves": [
+            "WILD_CHARGE",
+            "AURA_SPHERE"
         ]
     },
     {
@@ -128,14 +128,6 @@
         ]
     },
     {
-        "speciesId": "alakazam_mega",
-        "fastMove": "PSYCHO_CUT",
-        "chargedMoves": [
-            "FIRE_PUNCH",
-            "SHADOW_BALL"
-        ]
-    },
-    {
         "speciesId": "malamar_mega",
         "fastMove": "PSYWAVE",
         "chargedMoves": [
@@ -144,11 +136,19 @@
         ]
     },
     {
-        "speciesId": "mewtwo_armored",
-        "fastMove": "CONFUSION",
+        "speciesId": "zacian_hero",
+        "fastMove": "SNARL",
         "chargedMoves": [
-            "ROCK_SLIDE",
-            "DYNAMIC_PUNCH"
+            "CLOSE_COMBAT",
+            "WILD_CHARGE"
+        ]
+    },
+    {
+        "speciesId": "alakazam_mega",
+        "fastMove": "PSYCHO_CUT",
+        "chargedMoves": [
+            "FIRE_PUNCH",
+            "SHADOW_BALL"
         ]
     },
     {
@@ -160,27 +160,11 @@
         ]
     },
     {
-        "speciesId": "zapdos_shadow",
-        "fastMove": "THUNDER_SHOCK",
-        "chargedMoves": [
-            "DRILL_PECK",
-            "HEAT_WAVE"
-        ]
-    },
-    {
         "speciesId": "togekiss",
         "fastMove": "PECK",
         "chargedMoves": [
             "AURA_SPHERE",
             "PSYSHOCK"
-        ]
-    },
-    {
-        "speciesId": "zacian_hero",
-        "fastMove": "QUICK_ATTACK",
-        "chargedMoves": [
-            "CLOSE_COMBAT",
-            "WILD_CHARGE"
         ]
     },
     {
@@ -192,11 +176,19 @@
         ]
     },
     {
-        "speciesId": "gholdengo",
-        "fastMove": "HEX",
+        "speciesId": "zapdos_shadow",
+        "fastMove": "THUNDER_SHOCK",
         "chargedMoves": [
-            "SHADOW_BALL",
-            "POWER_GEM"
+            "DRILL_PECK",
+            "HEAT_WAVE"
+        ]
+    },
+    {
+        "speciesId": "mewtwo_armored",
+        "fastMove": "CONFUSION",
+        "chargedMoves": [
+            "ROCK_SLIDE",
+            "DYNAMIC_PUNCH"
         ]
     },
     {
@@ -205,6 +197,22 @@
         "chargedMoves": [
             "CLOSE_COMBAT",
             "BRICK_BREAK"
+        ]
+    },
+    {
+        "speciesId": "gholdengo",
+        "fastMove": "HEX",
+        "chargedMoves": [
+            "SHADOW_BALL",
+            "POWER_GEM"
+        ]
+    },
+    {
+        "speciesId": "kommo_o",
+        "fastMove": "DRAGON_TAIL",
+        "chargedMoves": [
+            "CLANGING_SCALES",
+            "CLOSE_COMBAT"
         ]
     },
     {
@@ -224,11 +232,11 @@
         ]
     },
     {
-        "speciesId": "kommo_o",
+        "speciesId": "zygarde",
         "fastMove": "DRAGON_TAIL",
         "chargedMoves": [
-            "CLANGING_SCALES",
-            "CLOSE_COMBAT"
+            "BULLDOZE",
+            "CRUNCH"
         ]
     },
     {
@@ -256,27 +264,19 @@
         ]
     },
     {
+        "speciesId": "tapu_lele",
+        "fastMove": "CONFUSION",
+        "chargedMoves": [
+            "PSYSHOCK",
+            "NATURES_MADNESS"
+        ]
+    },
+    {
         "speciesId": "volcanion",
         "fastMove": "INCINERATE",
         "chargedMoves": [
             "SCALD",
             "EARTH_POWER"
-        ]
-    },
-    {
-        "speciesId": "landorus_incarnate_shadow",
-        "fastMove": "MUD_SHOT",
-        "chargedMoves": [
-            "EARTH_POWER",
-            "ROCK_SLIDE"
-        ]
-    },
-    {
-        "speciesId": "raichu_mega_x",
-        "fastMove": "VOLT_SWITCH",
-        "chargedMoves": [
-            "BRICK_BREAK",
-            "VOLT_TACKLE"
         ]
     }
 ]

@@ -1,0 +1,8 @@
+[
+    {
+        "speciesId": "victreebel_mega_sp",
+        "fastMove": "SUCKER_PUNCH",
+        "chargedMoves": ["LEAF_BLADE", "SLUDGE_BOMB"],
+        "extraChargedMoves": ["ACID_SPRAY_PLUS"]
+    }
+]
