@@ -124,7 +124,7 @@ if(file_put_contents($formatsPath, json_encode($formats, JSON_PRETTY_PRINT | JSO
 }
 
 // Ensure rankings directories exist
-$categories = ["closers","attackers","defenders","leads","switches","chargers","consistency","overall","beaminess"];
+$categories = ["closers","attackers","defenders","leads","leads2","switches","chargers","consistency","overall","beaminess"];
 $rankingsCupDir = $dataDir . '/rankings/' . $name;
 foreach($categories as $category){
 	$dir = $rankingsCupDir . '/' . $category;

@@ -27,6 +27,10 @@
         "slug": "attackers",
         "shields": [0, 1],
         "energy": [0, 0]
+    }, {
+        "slug": "leads2",
+        "shields": [2, 2],
+        "energy": [0, 0]
     }],
     "cups": [],
 	"formats": [],

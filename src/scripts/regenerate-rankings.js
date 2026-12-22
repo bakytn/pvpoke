@@ -62,7 +62,7 @@ function makeCollector(page, stageName, cup, cp) {
 				return;
 			}
 
-			if (!response.ok()) {
+			if (!response.ok() || (await response.json()).status !== "Success") {
 				stageError = new Error(`[${stageName}] write.php failed for category "${category}"`);
 				return;
 			}
@@ -123,7 +123,10 @@ async function discoverFormatPairs(context, baseUrl) {
 	await sleep(DISCOVERY_STABILIZE_MS);
 
 	const optionList = await page.evaluate(() => {
-		return Array.from(document.querySelectorAll(".format-select option")).map((option) => ({
+		return Array.from(document.querySelectorAll(".format-select option")).filter(option => {
+			const cup = GameMaster.getInstance().getCupById(option.getAttribute("cup"));
+			return !cup?.rankingAlias;
+		}).map((option) => ({
 			cup: option.getAttribute("cup") || "",
 			cp: String(option.value || "").trim(),
 			title: String(option.textContent || "").trim(),
@@ -212,17 +215,22 @@ async function runSinglePair(context, baseUrl, pair, stageTimeoutMs, runIndex, r
 
 	const rankerPage = await context.newPage();
 	const rankerCollector = makeCollector(rankerPage, "ranker", cup, cp);
-	const rankerUrl = `${baseUrl}/ranker.php?cup=${encodedCup}&cp=${encodedCp}&autorun=1&headless=1&t=${nonce}`;
+	const scenario = process.env.RANKING_SCENARIO;
+	const scenarioQuery = scenario ? `&scenario=${encodeURIComponent(scenario)}` : "";
+	const rankerUrl = `${baseUrl}/ranker.php?cup=${encodedCup}&cp=${encodedCp}&autorun=1&headless=1&t=${nonce}${scenarioQuery}`;
 
 	console.log(`${progressPrefix} [ranker] opening ${rankerUrl}`);
 	await rankerPage.goto(rankerUrl, { waitUntil: "domcontentloaded", timeout: NAV_TIMEOUT_MS });
 
-	const rankerCategories = await waitForRankerCategories(rankerPage);
+	const available = await waitForRankerCategories(rankerPage);
+	if (scenario && !available.includes(scenario)) throw new Error(`Unknown ranking scenario: ${scenario}`);
+	const rankerCategories = scenario ? [scenario] : available;
 	console.log(`${progressPrefix} [ranker] expecting categories: ${rankerCategories.join(", ")}`);
 
 	await waitForExpectedCategories(rankerCollector, rankerCategories, "ranker", stageTimeoutMs);
 	rankerCollector.dispose();
 	await rankerPage.close();
+	if (scenario) return;
 
 	const overallPage = await context.newPage();
 	const overallCollector = makeCollector(overallPage, "overall", cup, cp);

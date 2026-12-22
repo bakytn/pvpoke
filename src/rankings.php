@@ -101,7 +101,14 @@ require_once 'header.php';
 			<select class="category-select">
 				<optgroup label="Categories">
 					<option value="overall" scenario="leads" sort="score">Overall</option>
-					<option value="leads" scenario="leads" sort="score">Leads</option>
+					<?php
+					$twoShieldFormats = [];
+					foreach (glob(__DIR__ . '/data/rankings/*/leads2/rankings-*.json') as $file) {
+						$twoShieldFormats[] = basename(dirname($file, 2)) . '/' . substr(basename($file, '.json'), strlen('rankings-'));
+					}
+					?>
+					<option value="leads2" scenario="leads2" sort="score" data-formats="<?= htmlspecialchars(json_encode($twoShieldFormats), ENT_QUOTES) ?>">2 Shields</option>
+					<option value="leads" scenario="leads" sort="score">Leads (1 shield)</option>
 					<option value="closers" scenario="closers" sort="score">Closers</option>
 					<option value="switches" scenario="switches" sort="score">Switches</option>
 					<option value="chargers" scenario="chargers" sort="score">Chargers</option>
@@ -123,6 +130,8 @@ require_once 'header.php';
 	<p class="description closers hide"><b>The best Pokemon with no shields in play.</b> Bulk or hard-hitting moves allow them to close out matchups.</p>
 
 	<p class="description leads hide"><b>The best Pokemon with shields in play.</b> Capable of applying pressure or winning extended fights, they're ideal leads in battle.</p>
+
+	<p class="description leads2 hide">Uses the Overall movesets. Both Pokémon start with two shields and zero energy.</p>
 
 	<p class="description attackers hide"><b>The best Pokemon against shielded opponents, while unshielded.</b> Their natural bulk, resistances, and strong attacks allow them to power through a disadvantage.</p>
 
@@ -234,7 +243,7 @@ require_once 'header.php';
 				<li>Iterate through the matchups again and weigh each individual Battle Rating by the opponent's average, calculating averages again each time. Iterate through this process multiple times. Only do this if matchups are even (same shields).</li>
 				<li>Calculate a Pokemon's category score as a percentage of its average weighted Battle Rating to the #1 Pokemon.</li>
 			</ol>
-			<li>For each Pokemon, calculate the geometric mean of its scores in every category for the overall score.</li>
+			<li>Overall combines the role scores and consistency. The 2 Shields ranking is scored separately.</li>
 		</ol>
 		<p>Battle Rating is at the core of the ranking algorithm. It tells us if a Pokemon wins in battle, and by how much. Averaging all of these tells us which Pokemon perform the best against the most other Pokemon.</p>
 		<p>Comparing averages alone isn't always best, though; you aren't equally likely to face every Pokemon, and numerous weak Pokemon of a certain type could skew the results in favor of their counters. So, the algorithm iterates through every matchup again and weighs each Battle Rating by the opponent's average. Now a good Battle Rating against a powerful Pokemon has more value than a good Battle Rating against a weak one. This process is recursive; a Pokemon that has a low original average might have a better weighted average, affecting all of the Pokemon who rate well against it, so this process runs a number of times to allow the top Pokemon and those that beat them to filter upward in the rankings.</p>

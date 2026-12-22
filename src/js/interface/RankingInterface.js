@@ -71,8 +71,9 @@ var InterfaceMaster = (function () {
 
 				pokeSearch.setBattle(battle);
 
+				var initialState = Object.assign({cup: "all", cp: 1500, cat: "overall"}, get);
 				window.addEventListener('popstate', function(e) {
-					get = e.state;
+					get = e.state || initialState;
 					self.loadGetData();
 				});
 			};
@@ -88,6 +89,18 @@ var InterfaceMaster = (function () {
 				$(".loading").show();
 
 				var format = gm.getFormat(cup, league);
+				var twoShields = $(".category-select option[value='leads2']");
+				var rankingCup = gm.getCupById(cup)?.rankingAlias || cup;
+				var available = (twoShields.data("formats") || []).includes(rankingCup + "/" + league);
+				twoShields.prop("disabled", !available).prop("hidden", !available);
+				if(category === "leads2" && !available){
+					category = "leads";
+					$(".category-select").val(category);
+				}
+				var selected = $(".category-select option:selected");
+				scenario = scenarios.find(s => s.slug === selected.attr("scenario")) || scenarios[0];
+				$(".description").hide();
+				$(".description." + (selected.attr("sort") === "score" ? category : selected.attr("sort"))).show();
 
 				if(format && format.rules){
 					$("a.format-rules").show();
@@ -151,6 +164,7 @@ var InterfaceMaster = (function () {
 					gm.loadRankingData(self, category, league, cup);
 				}, 50);
 
+				return category;
 			}
 
 			// Displays the grabbed data. Showoff.
@@ -624,17 +638,6 @@ var InterfaceMaster = (function () {
 									$(".category-select option[value=\""+val+"\"]").first().prop("selected", "selected");
 								}
 
-								// Show relevant description
-
-								var category = $(".category-select option:selected").val();
-								var sort = $(".category-select option:selected").attr("sort");
-
-								$(".description").hide();
-								if(sort == "score"){
-									$(".description."+category).show();
-								} else{
-									$(".description."+sort).show();
-								}
 								break;
 
 							case "cup":
@@ -784,7 +787,7 @@ var InterfaceMaster = (function () {
 
 					battle.setCup(cup);
 
-					self.displayRankings(category, cp, cup);
+					category = self.displayRankings(category, cp, cup);
 					self.pushHistoryState(cup, cp, category, null);
 				} else{
 					cp = $(".league-select option:selected").val();
@@ -800,7 +803,6 @@ var InterfaceMaster = (function () {
 				var cp = $(".format-select option:selected").val();
 				var cup = $(".format-select option:selected").attr("cup");
 				var category = $(".category-select option:selected").val();
-				var sort = $(".category-select option:selected").attr("sort");
 
 				if(! category){
 					category = "overall";
@@ -811,7 +813,7 @@ var InterfaceMaster = (function () {
 					return;
 				}
 
-				self.displayRankings(category, cp, cup);
+				category = self.displayRankings(category, cp, cup);
 				self.pushHistoryState(cup, cp, category, null);
 			}
 
@@ -822,25 +824,7 @@ var InterfaceMaster = (function () {
 
 				var cp = $(".format-select option:selected").val();
 				var category = $(".category-select option:selected").val();
-				var sort = $(".category-select option:selected").attr("sort");
-				var scenarioStr = $(".category-select option:selected").attr("scenario");
 				var cup = $(".format-select option:selected").attr("cup");
-
-				$(".description").hide();
-				if(sort == "score"){
-					$(".description."+category).show();
-				} else{
-					$(".description."+sort).show();
-				}
-
-				// Set the corresponding scenario
-
-				for(var i = 0; i < scenarios.length; i++){
-					if(scenarios[i].slug == scenarioStr){
-						scenario = scenarios[i];
-						break;
-					}
-				}
 
 				self.displayRankings(category, cp, cup);
 
@@ -1340,7 +1324,7 @@ var InterfaceMaster = (function () {
 					cup = "all";
 				}
 
-				var link = host + "rankings/"+cup+"/"+cp+"/"+category+"/"+pokemon.aliasId+"/";
+				var link = host + "rankings/"+cup+"/"+cp+"/"+category+"/"+pokemon.speciesId+"/";
 
 				$details.find(".share-link input").val(link);
 

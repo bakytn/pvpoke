@@ -156,11 +156,15 @@ var InterfaceMaster = (function () {
 					return;
 				}
 
-				var overallFile = webRoot+"data/rankings/"+cup.name+"/overall/rankings-"+cp+".json?v="+siteVersion;
+				var overallFile = webRoot+"data/rankings/"+(cup.rankingAlias || cup.name)+"/overall/rankings-"+cp+".json?v="+siteVersion;
 
 				function runForce(data){
 					if(ranker.setScenarioOverrides){
-						ranker.setScenarioOverrides(GameMaster.getInstance().data.rankingScenarios.slice());
+						var scenarios = GameMaster.getInstance().data.rankingScenarios.slice();
+						if(get && get.scenario){
+							scenarios = scenarios.filter(s => s.slug === get.scenario);
+						}
+						ranker.setScenarioOverrides(scenarios);
 					}
 					if(ranker.setMoveSelectMode){
 						ranker.setMoveSelectMode("force");
