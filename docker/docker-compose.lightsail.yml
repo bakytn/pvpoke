@@ -1,0 +1,9 @@
+# Production override for a Lightsail deployment. See docs/lightsail-https.md.
+services:
+  web:
+    restart: unless-stopped
+    volumes:
+      - ../src/.well-known:/var/www/html/.well-known:ro
+      - /etc/pvpoke-tls/apache-ssl.conf:/etc/apache2/conf-available/pvpoke-ssl.conf:ro
+      - /etc/letsencrypt/live/pvpoke-ip:/etc/letsencrypt/live/pvpoke-ip:ro
+      - /etc/letsencrypt/archive/pvpoke-ip:/etc/letsencrypt/archive/pvpoke-ip:ro

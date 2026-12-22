@@ -15,7 +15,9 @@ docker run --rm -v "$PWD":/app -w /app/src/data php:8.3-cli php compile.php
 docker run -d --rm --name pvpoke -p 80:80 -p 443:443 -v ~/pvpoke/src:/var/www/html/pvpoke/src pvpoke
 ```
 
-The Docker image serves both HTTP and HTTPS. HTTPS uses a self-signed development certificate for `localhost`, `127.0.0.1`, and `example.com`; open `https://localhost/pvpoke/src/` or `https://example.com/` and accept the browser warning. With Compose, override host ports with `PVPOKE_PORT` and `PVPOKE_HTTPS_PORT` if ports 80 or 443 are already in use.
+For local development, the Docker image serves HTTP and uses a self-signed certificate for HTTPS. Open `https://localhost/pvpoke/src/`. With Compose, override host ports with `PVPOKE_PORT` and `PVPOKE_HTTPS_PORT` if ports 80 or 443 are already in use.
+
+For a deployment with a publicly trusted certificate, see [Managing Let’s Encrypt on Lightsail](docs/lightsail-https.md) for restarts, container recreation, Compose, and renewal.
 
 ### Regenerate Rankings from CLI (Master League default)
 ```
